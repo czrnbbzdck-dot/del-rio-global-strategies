@@ -1,13 +1,11 @@
 {
-  "updatedAt": "2026-11-28T03:45:48Z",
+  "updatedAt": "2026-11-28T17:59:41Z",
   "featuredIds": [
-    "6a89018ebd552bf52014ddfbf2fac1546da2c9d85ccf3eef713b565ce49de06e",
-    "3d7fd52f19f178f080e11ba9b87994b79b77aaa92c82f0d3732fa33b8efcbc85",
-    "c45682b149152466e8c282a2e556eb605cede2aee6ae623b5ee8aa73a3ed662c"
+    "f2e3018ce6bf1751a2f34860ed5d68b3ccbc417e7922d3a7061bdc6f7a5dcc82"
   ],
   "lastRun": {
-    "startedAt": "2026-11-28T03:45:43Z",
-    "completedAt": "2026-11-28T03:45:48Z",
+    "startedAt": "2026-11-28T17:59:37Z",
+    "completedAt": "2026-11-28T17:59:41Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -18,7 +16,7 @@
       {
         "source": "ecb",
         "status": "success",
-        "items": 2
+        "items": 1
       },
       {
         "source": "european-commission",
@@ -28,12 +26,204 @@
       {
         "source": "federal-register",
         "status": "success",
-        "items": 8
+        "items": 17
       }
     ],
-    "freshArticles": 10
+    "freshArticles": 18
   },
   "articles": [
+    {
+      "id": "856f1f7799bee38109b946248073fbe2f2c0f56495464e356737c5435a09b7ec",
+      "headline": "Truth in Lending (Regulation Z)",
+      "description": "The Board and the Bureau (collectively, Agencies) are publishing final rules amending the official interpretations for the Agencies' regulations that implement the Truth in Lending Act (TILA). The Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd- Frank Act) amended TILA to require that the dollar threshold for exempt consumer credit transactions be adjusted annually by the annual percentage increase in the Consumer Price Index for Urban Wage Earners and…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z"
+    },
+    {
+      "id": "f088d07ab141c516126fce0369cb5233f6c4c5e484e3f6fb935142f1fe85e65d",
+      "headline": "Request for Comments Concerning Proposed Modification of Section 301 Action on Brazil's Acts, Policies, and Practices Related to Digital Trade and Electronic Payment Services; Unfair, Preferential Tariffs; Anti-Corruption Enforcement…",
+      "description": "The United States Trade Representative (Trade Representative) proposes a modification of the tariff action taken in connection with the Section 301 investigation of Brazil's acts, policies, and practices related to digital trade and electronic payment services; unfair, preferential tariffs; anti-corruption enforcement; intellectual property protection; ethanol market access; and illegal deforestation. Brazil has made insufficient progress in eliminating the acts, policies…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24231/request-for-comments-concerning-proposed-modification-of-section-301-action-on-brazils-acts-policies"
+    },
+    {
+      "id": "4cbefc0c7c025a8e17e3661d369a8b9fda439a0391b63166d7bb28fd69db32e7",
+      "headline": "Large-Bank Deposit Insurance Determination Modernization; Extension of Comment Period",
+      "description": "The FDIC is extending the public comment period on the proposed rule \"Large-Bank Deposit Insurance Determination Modernization,\" which was published in the Federal Register on November 4, 2026. The FDIC is extending the public comment period from January 4, 2027, to February 3, 2027, to provide interested parties with additional time to analyze the proposal and prepare comments.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24242/large-bank-deposit-insurance-determination-modernization-extension-of-comment-period"
+    },
+    {
+      "id": "094783808c0744dd9c8b6c9225a9da0f3bbfcc47d506a02aaf80bb6e3a865e28",
+      "headline": "International Competitive Services Product and Price Changes",
+      "description": "The Postal Service is revising Mailing Standards of the United States Postal Service, International Mail Manual (IMM[supreg]), and Notice 123, Price List, to reflect prices, product features, and classification changes to Competitive Services and other changes, as established by the Governors of the Postal Service.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24269/international-competitive-services-product-and-price-changes"
+    },
+    {
+      "id": "e7e62eb309cb454c73ba862fa1bb8f881d65f29ee708292d94c1a57111ff0aee",
+      "headline": "Fisheries of the Exclusive Economic Zone Off Alaska; Gulf of Alaska; 2027 and 2028 Harvest Specifications for Groundfish",
+      "description": "NMFS proposes 2027 and 2028 harvest specifications, apportionments, and Pacific halibut prohibited species catch (PSC) limits for the groundfish fishery of the Gulf of Alaska (GOA). This action is necessary to establish harvest limits for groundfish during the 2027 and 2028 fishing years and to accomplish the goals and objectives of the Fishery Management Plan for the Groundfish fisheries of the Gulf of Alaska (FMP). The 2027 harvest specifications supersede those…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24248/fisheries-of-the-exclusive-economic-zone-off-alaska-gulf-of-alaska-2027-and-2028-harvest"
+    },
+    {
+      "id": "62def8a52371e9f8e4570df9fd687723771865aeaa163af672e1d324bc177e94",
+      "headline": "Consumer Leasing (Regulation M)",
+      "description": "The Board and the Bureau (collectively, Agencies) are finalizing amendments to the official interpretations for the Agencies' regulations that implement the Consumer Leasing Act (CLA). The Dodd- Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act) amended the CLA to require that the dollar threshold for exempt consumer leases be adjusted annually by the annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m"
+    },
+    {
+      "id": "45a754fce31b3d218d63102effebcb39023dbdf4043986734222eac65a74598b",
+      "headline": "Constellation Energy Generation, LLC; Nine Mile Point Nuclear Station Unit 1; Environmental Assessment and Finding of No Significant Impact",
+      "description": "The U.S. Nuclear Regulatory Commission (NRC, the Commission) is issuing an environmental assessment (EA) and finding of no significant impact (FONSI) regarding the NRC's consideration of Subsequent License Renewal (SLR) for Nine Mile Point Nuclear Station Unit 1 (NMP1). This EA evaluates the environmental impacts of the subsequent license renewal of Renewed Facility Operating License No. DPR-63 for an additional 20 years of operation for NMP1 as well as alternatives. NMP1…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24232/constellation-energy-generation-llc-nine-mile-point-nuclear-station-unit-1-environmental-assessment"
+    },
+    {
+      "id": "a8d375d9c175e0f4b867d56bd9402d08c016b695859c4f866bc7862de443ebda",
+      "headline": "Appraisals for Higher-Priced Mortgage Loans Exemption Threshold",
+      "description": "The OCC, the Board, and the Bureau are finalizing amendments to the official interpretations for their regulations that implement section 129H of the Truth in Lending Act (TILA). Section 129H of TILA establishes special appraisal requirements for \"higher-risk mortgages,\" termed \"higher-priced mortgage loans\" or \"HPMLs\" in the agencies' regulations. The regulations provide that transactions of $25,000 or less are exempt from these requirements, adjusted annually based on any…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold"
+    },
+    {
+      "id": "1153c1b97eab1a3d7b6d84ce1c4f72a0cd6227dbfcf94be96de5d03c1f3d25e8",
+      "headline": "Application To Amend Authorization To Export Electric Energy; Hill County Electric Cooperative, Incorporated",
+      "description": "Hill County Electric Cooperative, Incorporated (the Applicant or HCE) has applied to amend its authorization to transmit electric energy from the United States to Canada pursuant to the Federal Power Act.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24273/application-to-amend-authorization-to-export-electric-energy-hill-county-electric-cooperative"
+    },
+    {
+      "id": "4fdaf26608895bf7aa2a732277df63ad037b754d5426c4ce3caa236a50b394ac",
+      "headline": "Application for Renewal of Authorization To Export Electric Energy; Trafigura Trading LLC",
+      "description": "Trafigura Trading LLC (the Applicant or Trafigura) has applied for renewed authorization to transmit electric energy from the United States to Canada pursuant to the Federal Power Act.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24276/application-for-renewal-of-authorization-to-export-electric-energy-trafigura-trading-llc"
+    },
+    {
+      "id": "52320a684f04c3aa327756e98c7292f9cfe5dfbe05953fbda1e1d85dac162cd6",
+      "headline": "Application for Renewal of Authorization To Export Electric Energy; Trafigura Trading LLC",
+      "description": "Trafigura Trading LLC (the Applicant or Trafigura) has applied for renewed authorization to transmit electric energy from the United States to Mexico pursuant to the Federal Power Act.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24275/application-for-renewal-of-authorization-to-export-electric-energy-trafigura-trading-llc"
+    },
+    {
+      "id": "6b6a2476b15d1e7e6a0ce5d32b4e4b1de888dbda814c3a4487588dfdf320b892",
+      "headline": "Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
+      "description": "SociVolta, Inc. (the Applicant or SociVolta) has applied for renewed authorization to transmit electric energy from the United States to Canada pursuant to the Federal Power Act.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24274/application-for-renewal-of-authorization-to-export-electric-energy-socivolta-inc"
+    },
+    {
+      "id": "82ca1fc2dbdd0c845bdae62de9f2acc2ac34e699c85772ba93913fee7d10304c",
+      "headline": "Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
+      "description": "SociVolta, Inc. (the Applicant or SociVolta) has applied for renewed authorization to transmit electric energy from the United States to Mexico pursuant to the Federal Power Act.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24272/application-for-renewal-of-authorization-to-export-electric-energy-socivolta-inc"
+    },
+    {
+      "id": "761a27a248e62cb58149b8ab744b729fd9af13dc8b5f7e737c0382c8d7b5ac53",
+      "headline": "Application for Final Commitment for a Long-Term Loan or Financial Guarantee in Excess of $100 Million: AP089509XX",
+      "description": "This Notice is to inform the public the Export-Import Bank of the United States (\"EXIM\") has received an application for final commitment for a long-term loan or financial guarantee in excess of $100 million. Comments received within the comment period specified below will be presented to the EXIM Board of Directors prior to final action on this Transaction.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24279/application-for-final-commitment-for-a-long-term-loan-or-financial-guarantee-in-excess-of-100"
+    },
+    {
+      "id": "b0929256a8bc53930ec549d62d0a8e2821d4f62d18a36ce27f9cbbf6566d8f84",
+      "headline": "Agency Information Collection Activities; 30 CFR Part 705-Restriction on Financial Interests of State Employees",
+      "description": "In accordance with the Paperwork Reduction Act of 1995, the Office of Surface Mining Reclamation and Enforcement (OSM) is proposing to renew an information collection.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24264/agency-information-collection-activities-30-cfr-part-705-restriction-on-financial-interests-of-state"
+    },
+    {
+      "id": "f2e3018ce6bf1751a2f34860ed5d68b3ccbc417e7922d3a7061bdc6f7a5dcc82",
+      "headline": "Boris Vujčić: Interview with Kurier",
+      "description": "Vujčić: The banking sector is, in my opinion, in the best condition it’s been in for a long time. Profitability is high and valuations have gone up. The price-to-book ratio is now only just below that of US banks. That was a problem for the European banking system for a long time. Banks are very well capitalised and have ample liquidity. This is a consequence of our experiences during the global financial crisis and the sovereign debt crisis, which led to changes in banking…",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-11-28T08:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
+    },
     {
       "id": "52093f454fd05226ac0068fe70cecc4fe6dd057c03fdf2dd0506811e3d9c954b",
       "headline": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
