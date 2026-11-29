@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T02:52:53Z",
+  "updatedAt": "2026-11-29T18:34:18Z",
   "featuredIds": [
     "f2e3018ce6bf1751a2f34860ed5d68b3ccbc417e7922d3a7061bdc6f7a5dcc82"
   ],
   "lastRun": {
-    "startedAt": "2026-11-29T02:52:50Z",
-    "completedAt": "2026-11-29T02:52:53Z",
+    "startedAt": "2026-11-29T18:34:15Z",
+    "completedAt": "2026-11-29T18:34:18Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -16,7 +16,7 @@
       {
         "source": "ecb",
         "status": "success",
-        "items": 1
+        "items": 0
       },
       {
         "source": "european-commission",
@@ -29,7 +29,7 @@
         "items": 17
       }
     ],
-    "freshArticles": 18
+    "freshArticles": 17
   },
   "articles": [
     {
