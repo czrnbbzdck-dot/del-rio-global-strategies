@@ -1,11 +1,13 @@
 {
-  "updatedAt": "2026-11-30T03:11:09Z",
+  "updatedAt": "2026-11-30T23:10:50Z",
   "featuredIds": [
-    "f2e3018ce6bf1751a2f34860ed5d68b3ccbc417e7922d3a7061bdc6f7a5dcc82"
+    "888c997f6f5aa1113268a2744b10c187042b8bf8a6eceec5920a7cdbc92486cc",
+    "856f1f7799bee38109b946248073fbe2f2c0f56495464e356737c5435a09b7ec",
+    "f088d07ab141c516126fce0369cb5233f6c4c5e484e3f6fb935142f1fe85e65d"
   ],
   "lastRun": {
-    "startedAt": "2026-11-30T03:11:08Z",
-    "completedAt": "2026-11-30T03:11:09Z",
+    "startedAt": "2026-11-30T23:10:40Z",
+    "completedAt": "2026-11-30T23:10:50Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -16,12 +18,12 @@
       {
         "source": "ecb",
         "status": "success",
-        "items": 0
+        "items": 2
       },
       {
         "source": "european-commission",
         "status": "success",
-        "items": 0
+        "items": 1
       },
       {
         "source": "federal-register",
@@ -29,9 +31,45 @@
         "items": 17
       }
     ],
-    "freshArticles": 17
+    "freshArticles": 20
   },
   "articles": [
+    {
+      "id": "888c997f6f5aa1113268a2744b10c187042b8bf8a6eceec5920a7cdbc92486cc",
+      "headline": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "description": "Turning to inflation, headline inflation increased to 4.0% in October, from 3.8% in September, driven largely by still rising energy inflation, which stood at 21.0%, after 19.0% in September. This reflects continued increases in the annual rates for gas and electricity inflation, partly dampened by a small decline in the annual rate for transport fuel prices. Food price inflation also increased to 1.5% in October, from 1.3% in September.",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-11-30T14:30:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+    },
+    {
+      "id": "2f35b7c563f4ac8b3bc59db4f28cd0056776d09f04cec29d6fa6bc0753bb6a09",
+      "headline": "Piero Cipollone: Interview with The Asian Banker",
+      "description": "There are three legs, so to speak. First, there is the infrastructure the central bank provides so that transactions can be settled in central bank money. Second, you need market participants to develop use cases. One example is tokenising collateral so that it can be traded intraday. This would allow banks to manage liquidity with smaller buffers and lower costs, meaning they could avoid having a large amount of high-quality collateral sitting idle on their balance sheets.…",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-11-30T10:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html"
+    },
+    {
+      "id": "fb80d4ee4beb2f9c5392673373f4d5cf2d05d0de575ce1129daf1c8c0666b285",
+      "headline": "President von der Leyen receives Blueprint to power Europe's economy with industrial AI",
+      "description": "European Commission Press release Brussels, 30 Nov 2026 Today, Commission President Ursula von der Leyen received a blueprint from Jim Hagemann Snabe, Special Envoy for Industrial AI, outlining how Europe can seize industrial artificial intelligence (AI) to drive growth and competitiveness.",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-11-30T08:27:09Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617"
+    },
     {
       "id": "856f1f7799bee38109b946248073fbe2f2c0f56495464e356737c5435a09b7ec",
       "headline": "Truth in Lending (Regulation Z)",
