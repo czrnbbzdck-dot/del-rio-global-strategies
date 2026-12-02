@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-11-30T23:10:50Z",
+  "updatedAt": "2026-12-02T07:38:01Z",
   "featuredIds": [
-    "888c997f6f5aa1113268a2744b10c187042b8bf8a6eceec5920a7cdbc92486cc",
-    "856f1f7799bee38109b946248073fbe2f2c0f56495464e356737c5435a09b7ec",
-    "f088d07ab141c516126fce0369cb5233f6c4c5e484e3f6fb935142f1fe85e65d"
+    "7f566d8212b57d5318e30124968c8c6cc5f31b86a1680f67f044b0a5842ff4b4",
+    "ced38aab47980a9fdb5dbcc88ae6cc0b648353a152620876a7f4b65e3b6c627c"
   ],
   "lastRun": {
-    "startedAt": "2026-11-30T23:10:40Z",
-    "completedAt": "2026-11-30T23:10:50Z",
-    "successfulSources": 4,
+    "startedAt": "2026-12-02T07:37:59Z",
+    "completedAt": "2026-12-02T07:38:01Z",
+    "successfulSources": 3,
     "sourceResults": [
       {
         "source": "bea",
@@ -18,7 +17,7 @@
       {
         "source": "ecb",
         "status": "success",
-        "items": 2
+        "items": 1
       },
       {
         "source": "european-commission",
@@ -27,13 +26,37 @@
       },
       {
         "source": "federal-register",
-        "status": "success",
-        "items": 17
+        "status": "failed",
+        "error": "Federal Register API response has an invalid format"
       }
     ],
-    "freshArticles": 20
+    "freshArticles": 2
   },
   "articles": [
+    {
+      "id": "7f566d8212b57d5318e30124968c8c6cc5f31b86a1680f67f044b0a5842ff4b4",
+      "headline": "Global Gateway continues to mobilise growing investments and to deliver strategic benefits for the EU and its partners",
+      "description": "European Commission Press release Brussels, 01 Dec 2026 Today, the Global Gateway Board reviewed progress on the implementation of Global Gateway, its growing portfolio of investment partnerships, and their contribution to shared strategic objectives. It confirmed that the EU's strategy for sustainable investment and connectivity around the world, continues to mobilise significant investments beyond its original ambition of €300 billion for the 2021–2027 period.",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-01T13:09:37Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2645"
+    },
+    {
+      "id": "ced38aab47980a9fdb5dbcc88ae6cc0b648353a152620876a7f4b65e3b6c627c",
+      "headline": "Piero Cipollone: Interview with The Banker",
+      "description": "I think we need to complete the journey with Appia, the Eurosystem initiative to develop an integrated European market for tokenised financial assets. Appia will develop European tokenisation standards and enable tokenised assets and tokenised central bank money to sit on the same platform. It will involve market participants, who need to develop clear use cases and invest in them.",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-01T08:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
+    },
     {
       "id": "888c997f6f5aa1113268a2744b10c187042b8bf8a6eceec5920a7cdbc92486cc",
       "headline": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
