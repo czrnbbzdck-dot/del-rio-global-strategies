@@ -1,23 +1,24 @@
 {
-  "updatedAt": "2026-12-02T07:38:01Z",
+  "updatedAt": "2026-12-03T12:20:35Z",
   "featuredIds": [
-    "7f566d8212b57d5318e30124968c8c6cc5f31b86a1680f67f044b0a5842ff4b4",
-    "ced38aab47980a9fdb5dbcc88ae6cc0b648353a152620876a7f4b65e3b6c627c"
+    "e96f8f5559d136d9d11c8f81a74d86f3d8f2a94bc592cd07f7427de218447638",
+    "42786c87f3c6debf002b12641a6fb3b620fcff0880e8dec166aa3c22bbb150e2",
+    "cf89b5c834a2a83cf28a161ed31fb489d9e146e51c129fa06c7fa70150b50010"
   ],
   "lastRun": {
-    "startedAt": "2026-12-02T07:37:59Z",
-    "completedAt": "2026-12-02T07:38:01Z",
-    "successfulSources": 3,
+    "startedAt": "2026-12-03T12:20:31Z",
+    "completedAt": "2026-12-03T12:20:35Z",
+    "successfulSources": 4,
     "sourceResults": [
       {
         "source": "bea",
         "status": "success",
-        "items": 0
+        "items": 1
       },
       {
         "source": "ecb",
         "status": "success",
-        "items": 1
+        "items": 3
       },
       {
         "source": "european-commission",
@@ -26,13 +27,157 @@
       },
       {
         "source": "federal-register",
-        "status": "failed",
-        "error": "Federal Register API response has an invalid format"
+        "status": "success",
+        "items": 7
       }
     ],
-    "freshArticles": 2
+    "freshArticles": 12
   },
   "articles": [
+    {
+      "id": "e96f8f5559d136d9d11c8f81a74d86f3d8f2a94bc592cd07f7427de218447638",
+      "headline": "Valencia and Regensburg win European Capital of Innovation Awards 2027",
+      "description": "European Commission Press release Brussels, 03 Dec 2026 Today, the European Commission announced the winners of the 2027 European Capital of Innovation Awards (iCapital), marking the twelfth edition of a competition which recognises cities using innovation to improve the lives of their residents.",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-03T10:36:11Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2679"
+    },
+    {
+      "id": "42786c87f3c6debf002b12641a6fb3b620fcff0880e8dec166aa3c22bbb150e2",
+      "headline": "Privacy Act of 1974; System of Records",
+      "description": "The Confidential Statements of Employment and Financial Interests, State-04, which is being rescinded, contained information about the filing of employment and financial interest statements from federal government employees. The statements helped to assure compliance with the standards of conduct for federal government employees and determine if a conflict of interest existed between the employment of individuals by the federal government and their personal employment and…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24518/privacy-act-of-1974-system-of-records"
+    },
+    {
+      "id": "c11ed8dfcfd24e0aec007291c0b95863dab3d7017649e48544cc07097d564282",
+      "headline": "Notice of Financial Documentation Requirements for the HUD Unified Grant System (HUGS) Recipient Portal",
+      "description": "This Notice announces the creation and implementation of the HUD Unified Grant System (HUGS) Recipient Portal, part of a multi-phase initiative to modernize grants management, enhance oversight of Federal investments, and improve visibility into the usage of grant funds. This Notice explains the basis for HUD's financial documentation and submission requirements, details the specific requirements of the HUGS Recipient Portal, and identifies which programs and grant awards…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24541/notice-of-financial-documentation-requirements-for-the-hud-unified-grant-system-hugs-recipient"
+    },
+    {
+      "id": "4b099d50fa3ff18f1fbe72cde92c3168972e672988893b42ffceaf01542078d1",
+      "headline": "Gas Powered Pressure Washers From Thailand, Institution of Antidumping and Countervailing Duty Investigations and Scheduling of Preliminary Phase Investigations",
+      "description": "The Commission hereby gives notice of the institution of investigations and commencement of preliminary phase antidumping and countervailing duty investigation Nos. 701-TA-813 and 731-TA-1815 (Preliminary) pursuant to the Tariff Act of 1930 to determine whether there is a reasonable indication that an industry in the United States is materially injured or threatened with material injury, or the establishment of an industry in the United States is materially retarded, by…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24471/gas-powered-pressure-washers-from-thailand-institution-of-antidumping-and-countervailing-duty"
+    },
+    {
+      "id": "cf89b5c834a2a83cf28a161ed31fb489d9e146e51c129fa06c7fa70150b50010",
+      "headline": "E6(R3) Good Clinical Practice: Annex 2; International Council for Harmonisation; Guidance for Industry; Availability",
+      "description": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled \"E6(R3) Good Clinical Practice: Annex 2.\" The guidance was prepared under the auspices of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH). The guidance provides additional considerations for the application of good clinical practice across various trial designs and data sources, specifically…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24478/e6r3-good-clinical-practice-annex-2-international-council-for-harmonisation-guidance-for-industry"
+    },
+    {
+      "id": "fee4bc7da0f775bc85558c9bad72d58ce3b391f1d9b3c89d253958b3c8804631",
+      "headline": "Duke Energy Carolinas, LLC; Catawba Nuclear Station, Unit 2; Exemption",
+      "description": "The U.S. Nuclear Regulatory Commission (NRC) is issuing an exemption in response to a request dated April 9, 2026, from Duke Energy Carolinas, LLC, to allow the use of AXIOM[supreg] fuel cladding at Catawba Nuclear Station, Unit 2. Current NRC regulations limit applicability to the use of fuel rod cladding with zircaloy or ZIRLO TM .",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24481/duke-energy-carolinas-llc-catawba-nuclear-station-unit-2-exemption"
+    },
+    {
+      "id": "75477b0729806c7cfbd7defd6347a83ac14cc676cb1aba935ce6fe6240412e72",
+      "headline": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Small Business Innovation Research (SBIR) Program Application Cover Sheet",
+      "description": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. The purpose of this notice is to allow for 60 days of public comment preceding submission of the collection to OMB.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24472/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for"
+    },
+    {
+      "id": "05443ba33c6e1f8efaad122be2f21218759658dca8a3cbcb2273ea31d92d082a",
+      "headline": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; NMFS Implementation of International Trade Data System",
+      "description": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. The purpose of this notice is to allow for 60 days of public comment preceding submission of the collection to OMB.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24501/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for"
+    },
+    {
+      "id": "8b8076f20ed9f649536913c19952bc535a791b0841035c610f3f982f8053389d",
+      "headline": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+      "description": "For evidence regarding the role of credit and leverage for financial crises, see Borio, C. and Drehmann, M. (2009), “ Assessing the risk of banking crises – revisited ”, BIS Quarterly Review , Bank for International Settlements, March and Schularick, M. and Taylor, A.M. (2012), “ Credit Booms Gone Bust: Monetary Policy, Leverage Cycles, and Financial Crises, 1870-2008 ”, American Economic Review , Vol. 102, No 2, April, pp. 1029-1061. Common measures of excessive credit…",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-02T17:30:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html"
+    },
+    {
+      "id": "01a5c416ba7047a46d097dfceb46a767875bf81a341fd467c5720eabed750c5e",
+      "headline": "Philip R. Lane: Interview with Die Zeit",
+      "description": "The driving force behind inflation is the price of energy, which is up 21% per cent in October compared to last year. If the geopolitical situation improves, we expect to see oil and gas prices fall again. What we will see next year is a transition. We will have the improvement from the energy prices, but we will also have the slow working out of what we call the indirect and second-round effects of high energy prices. So far, it's been mostly energy inflation, with not too…",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-02T16:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html"
+    },
+    {
+      "id": "5070fbb0b4ec611392977aabe6dde21e1e401e4c640ced8f29937359c502cffc",
+      "headline": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+      "description": "It is plausible that one of the factors behind this is that markets have been refining their reading of the implications of energy price developments in light of our reaction function. Early on, traders may have treated energy prices and, in particular, oil prices as a direct driver of policy rates. The subsequent weakening of the co-movement could reflect a more differentiated assessment of the implication of energy shocks for underlying inflation and monetary policy. Our…",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+    },
+    {
+      "id": "92d357909e1596b1947360471b5e2a76de817caec141e90465196d854f595fd1",
+      "headline": "GDP by County and Personal Income by County, 2025",
+      "description": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS. Personal income, in current dollars, increased in 3,087 counties, and decreased in 28 counties in 2025. County-level changes ranged from a 49.5 percent increase in Cochran County, TX, to a 16.9 percent decline in…",
+      "source": "U.S. Bureau of Economic Analysis",
+      "sourceUrl": "https://www.bea.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-02T13:30:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025"
+    },
     {
       "id": "7f566d8212b57d5318e30124968c8c6cc5f31b86a1680f67f044b0a5842ff4b4",
       "headline": "Global Gateway continues to mobilise growing investments and to deliver strategic benefits for the EU and its partners",
