@@ -1,39 +1,159 @@
 {
-  "updatedAt": "2026-12-03T12:20:35Z",
+  "updatedAt": "2026-12-04T10:57:12Z",
   "featuredIds": [
-    "e96f8f5559d136d9d11c8f81a74d86f3d8f2a94bc592cd07f7427de218447638",
-    "42786c87f3c6debf002b12641a6fb3b620fcff0880e8dec166aa3c22bbb150e2",
-    "cf89b5c834a2a83cf28a161ed31fb489d9e146e51c129fa06c7fa70150b50010"
+    "f8457562aaf4adbdd7c16a006626a2a3ab9cec1f16ff29d4126910826a698aba",
+    "69fcf91c8b24721e1fbf939c1180eaea3567852db427e784ce337a260a56222b",
+    "66d225f828ea9b7af1130b70dd8cb3ef428f0386342db7ddec00c44fcd12b697"
   ],
   "lastRun": {
-    "startedAt": "2026-12-03T12:20:31Z",
-    "completedAt": "2026-12-03T12:20:35Z",
+    "startedAt": "2026-12-04T10:57:10Z",
+    "completedAt": "2026-12-04T10:57:12Z",
     "successfulSources": 4,
     "sourceResults": [
       {
         "source": "bea",
         "status": "success",
-        "items": 1
+        "items": 0
       },
       {
         "source": "ecb",
         "status": "success",
-        "items": 3
+        "items": 1
       },
       {
         "source": "european-commission",
         "status": "success",
-        "items": 1
+        "items": 3
       },
       {
         "source": "federal-register",
         "status": "success",
-        "items": 7
+        "items": 6
       }
     ],
-    "freshArticles": 12
+    "freshArticles": 10
   },
   "articles": [
+    {
+      "id": "f8457562aaf4adbdd7c16a006626a2a3ab9cec1f16ff29d4126910826a698aba",
+      "headline": "Commission disburses nearly €1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems",
+      "description": "European Commission Press release Brussels, 04 Dec 2026 Today, the European Commission disbursed €1.79 billion to Ukraine, under €90 billion Ukraine Support Loan. The funding is provided in response to Ukraine's urgent military needs, as it continues to require capability support to defend itself against Russia's war of aggression.",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-04T09:19:31Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699"
+    },
+    {
+      "id": "6fad69db8217ea6081f43062912568f9871231fbd863d7510410b199deded3ee",
+      "headline": "Madrid wins 2027 Access City Award for leading the way in accessibility for persons with disabilities",
+      "description": "European Commission Press release Brussels, 04 Dec 2026 Madrid, Spain's capital, won the 2027 Access City Award, for its outstanding efforts to make the city accessible for persons with disabilities, backed by significant planning and investment. Through its Accessibility 3.0 model and Strategic Plan for Universal Accessibility, Madrid embeds accessibility across municipal policies and services with a dedicated department to oversee coordination. The city invested almost €1…",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-04T09:15:30Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2698"
+    },
+    {
+      "id": "0483f1ea5f674776204ff17a6d180e34da974eb49ec0a746474d8e8451fdb6db",
+      "headline": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "description": "Digital investment has expanded by 73% in real terms since 2014, increasing from 2.3% to 3.3% of euro area GDP by the first half of 2026 (Slide 5, left-hand side). This year, euro area firms are set to devote already around 10% of their total investment to AI. As a result, AI-related bank borrowing already accounts for roughly a quarter of credit growth to firms – a substantial share.",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-04T08:15:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
+    },
+    {
+      "id": "e05a72a8609cfed07ce0dc6a926d9de1317121989534d5d79f0db42ceb8e16b0",
+      "headline": "Commission proposes €800,000 from the European Globalisation Adjustment Fund to support 200 dismissed wood industry workers in Finland",
+      "description": "European Commission Press release Brussels, 04 Dec 2026 The European Commission has proposed €800,000 from the European Globalisation Adjustment Fund for Displaced Workers (EGF) to support 200 workers dismissed by six wood products manufacturers in Finland: Metsä Wood, Kurikka Timber, Kaskipuu, Honkarakenne, Fin-Terpuu, and Kumpuniemen Voima.",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-04T07:31:37Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2695"
+    },
+    {
+      "id": "69fcf91c8b24721e1fbf939c1180eaea3567852db427e784ce337a260a56222b",
+      "headline": "World Trade Center Health Program; Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074-Autoimmune Diseases; Finding of Insufficient Evidence",
+      "description": "The Administrator of the World Trade Center (WTC) Health Program has received 14 petitions (Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074) to add autoimmune diseases to the List of WTC-Related Health Conditions. Upon reviewing the scientific and medical literature, including information provided by the petitioners, the Administrator has determined that there is insufficient evidence available to support taking further action at this time…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24596/world-trade-center-health-program-petitions-027-028-030-037-038-040-043-044-049-054-064-065-072-and"
+    },
+    {
+      "id": "37325333e406901db34494fee3855c26e2b9b5e13d88936319584c5d6b0e2036",
+      "headline": "Technical Corrections to the Harmonized Tariff Schedule of the United States",
+      "description": "The United States Trade Representative (Trade Representative) is making technical corrections to the Harmonized Tariff Schedule of the United States (HTSUS), as set forth in the Annex to this notice.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24600/technical-corrections-to-the-harmonized-tariff-schedule-of-the-united-states"
+    },
+    {
+      "id": "66d225f828ea9b7af1130b70dd8cb3ef428f0386342db7ddec00c44fcd12b697",
+      "headline": "Supplement to Commission Guidance Regarding Proxy Voting Responsibilities of Investment Advisers",
+      "description": "The Securities and Exchange Commission (the \"Commission\" or the \"SEC\") is publishing supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940 (the \"Advisers Act\") and the regulations thereunder, in light of the evolving proxy landscape, including the development of additional types of proxy voting arrangements.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24680/supplement-to-commission-guidance-regarding-proxy-voting-responsibilities-of-investment-advisers"
+    },
+    {
+      "id": "740a98ad95d91d4f9bbbd2726982e842d4862f105d38baa1fafa4f32bad08588",
+      "headline": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern",
+      "description": "FinCEN is issuing a notice of proposed rulemaking (NPRM), pursuant to section 311 of the USA PATRIOT Act, that finds the United Arab Emirates-based branches of United Bank Limited (collectively, United Bank Limited UAE) to be a financial institution operating outside the United States of primary money laundering concern. On the basis of that finding, the NPRM proposes imposing a special measure to prohibit U.S. financial institutions from opening or maintaining a…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "Global",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating"
+    },
+    {
+      "id": "afa358f2c6cf661d20b394b2b83c0ad5543a540a1f4b16fda8c12ea1e9125ff8",
+      "headline": "Agency Information Collection Activities; Proposed eCollection, eComments Requested; Reinstatement of a Previously Approved Collection; Application for Import Quota for Ephedrine, Pseudoephedrine, and Phenylpropanolamine (DEA Form 488)",
+      "description": "The Drug Enforcement Administration (DEA), Department of Justice (DOJ), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995. The proposed information collection was previously published in the Federal Register, at 91 FR 60416, on September 23, 2026, allowing a 60-day comment period.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24632/agency-information-collection-activities-proposed-ecollection-ecomments-requested-reinstatement-of-a"
+    },
+    {
+      "id": "c541b5b977cea447f4da08461606bc48b61c0d050d3613baf4ad3e1b04fe4d81",
+      "headline": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Revision of and Reinstatement of Previously Approved Collection; Electronic Applications for the Attorney Student Loan Repayment Program",
+      "description": "The Office of Adjudication, Recruitment and Management, Department of Justice (DOJ), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995. The proposed information collection was previously published in the Federal Register on October 7, 2026, 91 FR 64187, allowing a 60-day comment period. No comments were received.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24628/agency-information-collection-activities-proposed-ecollection-ecomments-requested-revision-of-and"
+    },
     {
       "id": "e96f8f5559d136d9d11c8f81a74d86f3d8f2a94bc592cd07f7427de218447638",
       "headline": "Valencia and Regensburg win European Capital of Innovation Awards 2027",
