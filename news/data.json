@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-05T03:24:05Z",
+  "updatedAt": "2026-12-05T18:39:51Z",
   "featuredIds": [
     "6fad69db8217ea6081f43062912568f9871231fbd863d7510410b199deded3ee",
     "37325333e406901db34494fee3855c26e2b9b5e13d88936319584c5d6b0e2036",
     "afa358f2c6cf661d20b394b2b83c0ad5543a540a1f4b16fda8c12ea1e9125ff8"
   ],
   "lastRun": {
-    "startedAt": "2026-12-05T03:24:02Z",
-    "completedAt": "2026-12-05T03:24:05Z",
+    "startedAt": "2026-12-05T18:39:49Z",
+    "completedAt": "2026-12-05T18:39:51Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -18,22 +18,130 @@
       {
         "source": "ecb",
         "status": "success",
-        "items": 1
+        "items": 0
       },
       {
         "source": "european-commission",
         "status": "success",
-        "items": 2
+        "items": 0
       },
       {
         "source": "federal-register",
         "status": "success",
-        "items": 6
+        "items": 9
       }
     ],
     "freshArticles": 9
   },
   "articles": [
+    {
+      "id": "c654da265882abb9eee896647bb06d5596e3cf2cf23c6771b31a55e7f0866082",
+      "headline": "Providing Submissions in Electronic Format-Postmarketing Safety Reports (Revised); Draft Guidance for Industry; Availability",
+      "description": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry titled \"Providing Submissions in Electronic Format--Postmarketing Safety Reports (Revised).\" This draft revises the final guidance, which was issued in April 2022, and is intended to provide general information pertaining to electronic submission of postmarketing safety reports (individual case safety reports (ICSRs), attachments to ICSRs (ICSR attachments)), and…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24752/providing-submissions-in-electronic-format-postmarketing-safety-reports-revised-draft-guidance-for"
+    },
+    {
+      "id": "7dd036394ae222299dca891105bc29272d389925bf90b52270b76ecc8d47988c",
+      "headline": "Oil Country Tubular Goods From Austria, Taiwan, and United Arab Emirates; Scheduling of the Final Phase of Countervailing Duty and Antidumping Duty Investigations",
+      "description": "The Commission hereby gives notice of the scheduling of the final phase of antidumping and countervailing duty investigation Nos. 701-TA-791 and 731-TA-1779-1781 (Final) pursuant to the Tariff Act of 1930 to determine whether an industry in the United States is materially injured or threatened with material injury, or the establishment of an industry in the United States is materially retarded, by reason of imports of oil country tubular goods from Austria, Taiwan, and…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24722/oil-country-tubular-goods-from-austria-taiwan-and-united-arab-emirates-scheduling-of-the-final-phase"
+    },
+    {
+      "id": "68650d33559cc4b606f3efd2e7e57c30898e77120bd24bc55a03658f4102f485",
+      "headline": "Donald Nchamukong: Final Debarment Order",
+      "description": "The Food and Drug Administration (FDA or the Agency) is issuing an order under the Federal Food, Drug, and Cosmetic Act (FD&C Act) debarring Donald Nchamukong for a period of 5 years from importing or offering for import any drug into the United States. FDA bases this order on a finding that Mr. Nchamukong was convicted of one felony count under Federal law for conspiracy to smuggle goods into the United States, to commit loan fraud, and to distribute controlled substances.…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24727/donald-nchamukong-final-debarment-order"
+    },
+    {
+      "id": "d8df4e9738c2bc171ab9fd18e7f5da1ebe3702f6d54f5cda10efcddfff838c1f",
+      "headline": "Credit Watch Termination Initiative; Terminations of Direct Endorsement (DE) Approval",
+      "description": "This notice advises of the cause and effect of terminations of Direct Endorsement (DE) approval taken by HUD's Federal Housing Administration (FHA) against HUD-approved mortgagees through the FHA Credit Watch Termination Initiative. This notice includes a list of mortgagees that have had their DE Approval terminated.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24720/credit-watch-termination-initiative-terminations-of-direct-endorsement-de-approval"
+    },
+    {
+      "id": "05b0d6136790f36a1c9ae0a40721d322fdf670e5163e946638a290368908d83c",
+      "headline": "Compliance Policy for Registration and Product Listing for Owners and Operators of Domestic Tobacco Product Establishments; Guidance for Industry; Availability",
+      "description": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a final guidance for industry titled \"Compliance Policy for Registration and Product Listing for Owners and Operators of Domestic Tobacco Product Establishments.\" This guidance document is intended to assist owners and operators of domestic tobacco product establishments with the registration and product listing submissions required by the Food, Drug, and Cosmetic Act (FD&C Act).…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24746/compliance-policy-for-registration-and-product-listing-for-owners-and-operators-of-domestic-tobacco"
+    },
+    {
+      "id": "4b72a54e4926c195eba070c97a7fa497074b809ec9d91c58e8a68bf55441cdab",
+      "headline": "Certain Balloon Dilation Devices, Systems, and Components Thereof; Notice of a Final Determination Finding a Violation of Section 337; Issuance of a Limited Exclusion Order and a Cease and Desist Order; Termination of Investigation",
+      "description": "Notice is hereby given that the U.S. International Trade Commission (\"Commission\") has determined that Respondents Fiagon GmbH of Hennigsdorf, Germany; Fiagon NA, LLC of Austin, Texas; and Hemostasis, LLC of White Bear Lake, Minnesota (collectively, \"Respondents\") have violated section 337 of the Tariff Act of 1930, as amended, by importing, selling for importation, or selling in the United States after importation certain balloon dilation devices, systems, and components…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24723/certain-balloon-dilation-devices-systems-and-components-thereof-notice-of-a-final-determination"
+    },
+    {
+      "id": "a6dc3efdd503471b307d23f02cfe28df4d17ce8429d596018a5337f176c2294c",
+      "headline": "Bureau of Political-Military Affairs, Directorate of Defense Trade Controls: Notifications to the Congress of Proposed Commercial Export Licenses",
+      "description": "The Directorate of Defense Trade Controls and the Department of State give notice that the attached Notifications of Proposed Commercial Export Licenses were submitted to Congress on the dates indicated.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24736/bureau-of-political-military-affairs-directorate-of-defense-trade-controls-notifications-to-the"
+    },
+    {
+      "id": "794e23b53153ab903d596644e5d11be009b5f7b139912bfc1e2b3bf1ae2be7f4",
+      "headline": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; West Coast Groundfish Trawl Economic Data Collection",
+      "description": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. The purpose of this notice is to allow for 60 days of public comment preceding submission of the collection to OMB.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24762/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for"
+    },
+    {
+      "id": "95318c6417f042a4882962656691b1fec44b2bac676a5ebfcf433d145f3601aa",
+      "headline": "60 Day Notice of Request for Extension of a Currently Approved Information Collection: Advance of Loan Funds and Budgetary Control and Other Related Burdens, OMB Control No.: 0572-0015",
+      "description": "In accordance with the Paperwork Reduction Act of 1995 (44 U.S.C. chapter 35, as amended), this notice announces the Rural Utilities Service's (RUS) intention to request an extension of a currently approved information collection package and invites comments on this information collection.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24724/60-day-notice-of-request-for-extension-of-a-currently-approved-information-collection-advance-of"
+    },
     {
       "id": "f8457562aaf4adbdd7c16a006626a2a3ab9cec1f16ff29d4126910826a698aba",
       "headline": "Commission disburses nearly €1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems",
