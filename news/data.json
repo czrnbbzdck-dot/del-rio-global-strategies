@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-08T21:48:12Z",
+  "updatedAt": "2026-12-09T06:30:14Z",
   "featuredIds": [
     "565b0f0ad99746bb18f2864226b17df42821f2db908675321d13c9dd326752c7",
-    "7547f1ebafbfe7805bb337ba94187c13d8510c3dc7b59ac2f4c63a0c99cbe5ca",
-    "10734731304e6b156772ae3852fcec5ff24172a6aa84e71d068a2d4c59281223"
+    "7547f1ebafbfe7805bb337ba94187c13d8510c3dc7b59ac2f4c63a0c99cbe5ca"
   ],
   "lastRun": {
-    "startedAt": "2026-12-08T21:48:09Z",
-    "completedAt": "2026-12-08T21:48:12Z",
-    "successfulSources": 4,
+    "startedAt": "2026-12-09T06:30:11Z",
+    "completedAt": "2026-12-09T06:30:14Z",
+    "successfulSources": 3,
     "sourceResults": [
       {
         "source": "bea",
@@ -27,11 +26,11 @@
       },
       {
         "source": "federal-register",
-        "status": "success",
-        "items": 10
+        "status": "failed",
+        "error": "Federal Register API response has an invalid format"
       }
     ],
-    "freshArticles": 12
+    "freshArticles": 2
   },
   "articles": [
     {
