@@ -1,18 +1,19 @@
 {
-  "updatedAt": "2026-12-09T06:30:14Z",
+  "updatedAt": "2026-12-10T00:39:26Z",
   "featuredIds": [
-    "565b0f0ad99746bb18f2864226b17df42821f2db908675321d13c9dd326752c7",
-    "7547f1ebafbfe7805bb337ba94187c13d8510c3dc7b59ac2f4c63a0c99cbe5ca"
+    "94000af7f011c1db0f0d1f1977989b2d285c0bf377d4314b61bf955deaccf173",
+    "ace458beb724f4abe0090a9cc68df662a8e75bc49bb31434a96bd9a9ddf54263",
+    "56b7aa4265474ec7f1a785e070e5a81840793db65ff0f9dc6346501fd1a3fca4"
   ],
   "lastRun": {
-    "startedAt": "2026-12-09T06:30:11Z",
-    "completedAt": "2026-12-09T06:30:14Z",
-    "successfulSources": 3,
+    "startedAt": "2026-12-10T00:39:23Z",
+    "completedAt": "2026-12-10T00:39:26Z",
+    "successfulSources": 4,
     "sourceResults": [
       {
         "source": "bea",
         "status": "success",
-        "items": 1
+        "items": 0
       },
       {
         "source": "ecb",
@@ -26,13 +27,61 @@
       },
       {
         "source": "federal-register",
-        "status": "failed",
-        "error": "Federal Register API response has an invalid format"
+        "status": "success",
+        "items": 4
       }
     ],
-    "freshArticles": 2
+    "freshArticles": 5
   },
   "articles": [
+    {
+      "id": "94000af7f011c1db0f0d1f1977989b2d285c0bf377d4314b61bf955deaccf173",
+      "headline": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "description": "Significant banks in the euro area play a relatively minor role in providing direct funding to firms along the AI supply chain [ 5 ] . A sudden reassessment of AI-related valuations could therefore initially affect non-bank investors more directly. But banks could still face spillovers through their links with non-bank financial institutions, financial market volatility and the increasing use of debt to finance AI investment. This requires close monitoring and sound risk…",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-09T17:30:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+    },
+    {
+      "id": "ace458beb724f4abe0090a9cc68df662a8e75bc49bb31434a96bd9a9ddf54263",
+      "headline": "Uniform Financial Institutions Rating System",
+      "description": "The Federal Financial Institutions Examination Council (FFIEC) is revising the Uniform Financial Institutions Rating System (UFIRS), commonly referred to as the CAMELS rating system. The revised framework will strengthen the link between CAMELS ratings and a financial institution's safety and soundness by focusing component and composite ratings on factors that materially affect an institution's financial condition and risk profile, and by improving the transparency of…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24969/uniform-financial-institutions-rating-system"
+    },
+    {
+      "id": "56b7aa4265474ec7f1a785e070e5a81840793db65ff0f9dc6346501fd1a3fca4",
+      "headline": "Federal Sector Equal Employment Opportunity",
+      "description": "The Equal Employment Opportunity Commission (EEOC or Commission) revises 29 CFR part 1614, governing equal employment opportunity complaints by Federal employees and applicants. The final rule replaces mandatory counseling with a request for resolution; requires agencies in all cases to issue final agency decisions after investigation, subject to appeal to the Commission with de novo review and referral to an administrative judge when necessary or efficient; disallows…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24991/federal-sector-equal-employment-opportunity"
+    },
+    {
+      "id": "62c0d74aaa4f97210d171d6aa7a4a59afa0be5d9a6a800de97044961c1f256dc",
+      "headline": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Passengers and Motor Carriers of Property",
+      "description": "In accordance with the Paperwork Reduction Act of 1995, FMCSA announces its plan to submit the Information Collection Request (ICR) described below to the Office of Management and Budget (OMB) for review and approval and invites public comment. FMCSA requests approval to renew an ICR titled, \"Financial Responsibility for Motor Carriers of Passengers and Motor Carriers of Property.\" The information collected will be used to help ensure that motor carriers of passengers and…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24959/agency-information-collection-activities-renewal-of-an-approved-information-collection-financial"
+    },
     {
       "id": "565b0f0ad99746bb18f2864226b17df42821f2db908675321d13c9dd326752c7",
       "headline": "U.S. International Trade in Goods and Services, October 2026",
