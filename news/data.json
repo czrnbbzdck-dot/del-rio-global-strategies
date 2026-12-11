@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-10T00:39:26Z",
+  "updatedAt": "2026-12-11T03:06:17Z",
   "featuredIds": [
-    "94000af7f011c1db0f0d1f1977989b2d285c0bf377d4314b61bf955deaccf173",
-    "ace458beb724f4abe0090a9cc68df662a8e75bc49bb31434a96bd9a9ddf54263",
-    "56b7aa4265474ec7f1a785e070e5a81840793db65ff0f9dc6346501fd1a3fca4"
+    "2b86f50090df35e4cdd62fd10a517a096bd8161ac2753a05c7ded145a488ff4d",
+    "2ada01c15d1514ea764aab92ab533b4ec5c4fadc49364680e619915497802998",
+    "04fc2cfcd35866fd9e5bf336bf230204a5711d10b6e9f06f8c9c29a6dafe16c8"
   ],
   "lastRun": {
-    "startedAt": "2026-12-10T00:39:23Z",
-    "completedAt": "2026-12-10T00:39:26Z",
+    "startedAt": "2026-12-11T03:06:13Z",
+    "completedAt": "2026-12-11T03:06:17Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -28,12 +28,144 @@
       {
         "source": "federal-register",
         "status": "success",
-        "items": 4
+        "items": 11
       }
     ],
-    "freshArticles": 5
+    "freshArticles": 12
   },
   "articles": [
+    {
+      "id": "2b86f50090df35e4cdd62fd10a517a096bd8161ac2753a05c7ded145a488ff4d",
+      "headline": "Frank Elderson: Interview with Milano Finanza",
+      "description": "The European banking system is well capitalised, highly liquid and profitable. But resilience is not the same thing as immunity to risk. The risk environment remains very uncertain. Geopolitical tensions can affect banks through weaker economic growth, disruptions to trade and market volatility.",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-10T07:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
+    },
+    {
+      "id": "2ada01c15d1514ea764aab92ab533b4ec5c4fadc49364680e619915497802998",
+      "headline": "Work Participation Rate Calculation Changes: Recalibration of the Caseload Reduction Credit and Prohibition of Small Checks in Work Participation Rate Calculation",
+      "description": "This Final Rule amends the Temporary Assistance for Needy Families (TANF) program regulations to reset the base year of the caseload reduction credit to the new year established by Congress of FY 2015, and to exclude from the TANF work participation rate calculations certain cases that receive assistance payments benefits of less than $35 per month. These changes are required by the Fiscal Responsibility Act (FRA) of 2023.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25055/work-participation-rate-calculation-changes-recalibration-of-the-caseload-reduction-credit-and"
+    },
+    {
+      "id": "8e47757ea404ab026d23db4a55270b539d2ceab7d92f81089c76f7e37ebccad0",
+      "headline": "Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)",
+      "description": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending the regulation text and official interpretations for Regulation Z, which implements the Truth in Lending Act (TILA). The Bureau calculates the dollar amounts for provisions in Regulation Z annually; this final rule revises the amounts for provisions implementing TILA and its amendments, including the Home Ownership and Equity Protection Act of 1994 (HOEPA), and the Dodd-Frank Wall Street…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified"
+    },
+    {
+      "id": "36280e4e39473031b4f21958508b446a64eb26a09b3d0ab5b807810b11bfad32",
+      "headline": "Notice of Final Guidance for Preferred Loan Sizing for Transit-Oriented Development Projects Under the Railroad Rehabilitation and Improvement Financing Program and Transportation Infrastructure Finance and Innovation Act Program",
+      "description": "The Build America Bureau (Bureau) is finalizing its policy guidance regarding the preferred maximum loan sizing methodology for transit-oriented development (TOD) projects under the Railroad Rehabilitation and Improvement Financing (RRIF) and Transportation Infrastructure Finance and Innovation Act (TIFIA) credit programs. This notice addresses public comments received in response to the proposed guidance published on April 23, 2026.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25056/notice-of-final-guidance-for-preferred-loan-sizing-for-transit-oriented-development-projects-under"
+    },
+    {
+      "id": "d0baa0d44da56b29db6c03ad0367e9bd9a1313ff61da668233cdadcd3a630d76",
+      "headline": "Information Collection; Small Business Size Rerepresentation",
+      "description": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning small business size rerepresentation. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25111/information-collection-small-business-size-rerepresentation"
+    },
+    {
+      "id": "f508275a54bfdba7eb64934941dabe5bdbc31edeeb44ede9be5efc4e0fb26ec5",
+      "headline": "Information Collection; Federal Acquisition Regulation Part 3: Improper Business Practices and Personal Conflicts of Interest",
+      "description": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning Federal Acquisition Regulation part 3, Improper Business Practices and Personal Conflicts of Interest. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25107/information-collection-federal-acquisition-regulation-part-3-improper-business-practices-and"
+    },
+    {
+      "id": "94d57ca5781cd771ce03e800cc7ca3dd814943d768a79ecdec0efe34f86f4e0d",
+      "headline": "Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Pacific Cod in the Western Regulatory Area of the Gulf of Alaska",
+      "description": "NMFS is reallocating the projected unused amount of Pacific cod from catcher vessels using trawl gear to catcher vessels using hook-and-line gear and to vessels using pot gear in the Western Regulatory Area of the Gulf of Alaska (GOA). This action is necessary to allow the 2026 total allowable catch (TAC) of Pacific cod to be harvested in the Western Regulatory Area of the GOA.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25098/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-pacific-cod-in-the-western"
+    },
+    {
+      "id": "aee0838f7e71537c876199e54976a99af59aa63e929e8687634306b71e884847",
+      "headline": "Fiduciary Duties in Selecting Designated Investment Alternatives",
+      "description": "This document contains a final rule that clarifies, and provides a safe harbor for, a fiduciary's duty of prudence under the Employee Retirement Income Security Act of 1974 (ERISA) in connection with selecting designated investment alternatives for a participant- directed individual account plan, including asset allocation funds that hold alternative assets.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25049/fiduciary-duties-in-selecting-designated-investment-alternatives"
+    },
+    {
+      "id": "63979c98a13ff870bc32df59bf9b3cc09753dae3eacf5f77fcc34639aa91af8c",
+      "headline": "Fair Credit Reporting Act Disclosures",
+      "description": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending an appendix for Regulation V, which implements the Fair Credit Reporting Act (FCRA). The Bureau is required to calculate annually the dollar amount of the maximum allowable charge for disclosures by a consumer reporting agency to a consumer pursuant to section 609 of the FCRA; this final rule establishes the maximum allowable charge for the 2027 calendar year.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures"
+    },
+    {
+      "id": "303475777f89c2a862977f76d19c86695184352409393f6f2084e6dc6669b339",
+      "headline": "Duke Energy Progress, LLC; Brunswick Steam Electric Plant, Units 1 and 2; Subsequent License Renewal Application",
+      "description": "The U.S. Nuclear Regulatory Commission (NRC) has received an application for the subsequent renewal of Renewed Facility Operating Licenses No. DPR-71 and DPR-62, which authorizes Duke Energy Progress, LLC (DEP, the applicant) to operate Brunswick Steam Electric Plant (BSEP), Units 1 and 2. The subsequent renewed licenses would authorize the applicant to operate BSEP, Units 1 and 2, for an additional 20 years beyond the period specified in the current licenses. The current…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25067/duke-energy-progress-llc-brunswick-steam-electric-plant-units-1-and-2-subsequent-license-renewal"
+    },
+    {
+      "id": "04fc2cfcd35866fd9e5bf336bf230204a5711d10b6e9f06f8c9c29a6dafe16c8",
+      "headline": "Choline Salts From China; Scheduling of the Final Phase of Countervailing Duty and Antidumping Duty Investigations",
+      "description": "The Commission hereby gives notice of the scheduling of the final phase of antidumping and countervailing duty investigation Nos. 701-TA-798 and 731-TA-1794 (Final) pursuant to the Tariff Act of 1930 to determine whether an industry in the United States is materially injured or threatened with material injury, or the establishment of an industry in the United States is materially retarded, by reason of imports of choline salts from China, provided for in subheading…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25068/choline-salts-from-china-scheduling-of-the-final-phase-of-countervailing-duty-and-antidumping-duty"
+    },
     {
       "id": "94000af7f011c1db0f0d1f1977989b2d285c0bf377d4314b61bf955deaccf173",
       "headline": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
