@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-11T03:06:17Z",
+  "updatedAt": "2026-12-12T03:04:31Z",
   "featuredIds": [
-    "2b86f50090df35e4cdd62fd10a517a096bd8161ac2753a05c7ded145a488ff4d",
-    "2ada01c15d1514ea764aab92ab533b4ec5c4fadc49364680e619915497802998",
-    "04fc2cfcd35866fd9e5bf336bf230204a5711d10b6e9f06f8c9c29a6dafe16c8"
+    "447ac90ef398639dbef4b9553b93f7bf24b6948d9d68096eddd040087752b76c",
+    "324d9248b1b3854ab2af2adbb0bd538f9162f23a3ca0eec8b857e2dae65131fd",
+    "0a98695d32ba513e33913e9364105f3dc07953c1724a23784e8593080b17058d"
   ],
   "lastRun": {
-    "startedAt": "2026-12-11T03:06:13Z",
-    "completedAt": "2026-12-11T03:06:17Z",
+    "startedAt": "2026-12-12T03:04:28Z",
+    "completedAt": "2026-12-12T03:04:31Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -18,22 +18,130 @@
       {
         "source": "ecb",
         "status": "success",
-        "items": 1
+        "items": 0
       },
       {
         "source": "european-commission",
         "status": "success",
-        "items": 0
+        "items": 3
       },
       {
         "source": "federal-register",
         "status": "success",
-        "items": 11
+        "items": 6
       }
     ],
-    "freshArticles": 12
+    "freshArticles": 9
   },
   "articles": [
+    {
+      "id": "447ac90ef398639dbef4b9553b93f7bf24b6948d9d68096eddd040087752b76c",
+      "headline": "Commission welcomes political agreement on European Business Wallets",
+      "description": "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the political agreement by the European Parliament and the Council on the European Business Wallets",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-11T10:28:20Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812"
+    },
+    {
+      "id": "c0fc8b9cca0c97c9bb63902e890caad2cfce50e2a1a5946a75677f8da1bc532f",
+      "headline": "Commission welcomes Member States' agreement on the recast of the Directive on Administrative Cooperation in taxation",
+      "description": "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the general approach reached by EU ministers in the Economic and Financial Affairs Council today on the recast of the Directive on Administrative Cooperation in the field of taxation (DAC).",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-11T09:21:06Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2806"
+    },
+    {
+      "id": "5a2d8d38cdccce5113d1fe7a9b2ce28f89a1eb021f2ccaafa93c332f5a3847a7",
+      "headline": "Commission welcomes Member States' agreement to protect public health with a modernised tobacco taxation framework",
+      "description": "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the general approach reached by EU ministers in the Economic and Financial Affairs Council today on the revision of the EU's Tobacco Taxation Directive.",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-11T09:20:42Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805"
+    },
+    {
+      "id": "324d9248b1b3854ab2af2adbb0bd538f9162f23a3ca0eec8b857e2dae65131fd",
+      "headline": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "description": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill with alien workers on a permanent or temporary basis through certain EB-2 and EB-3 employment-based immigrant visas via the Permanent Labor Certification (PERM)…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
+    },
+    {
+      "id": "3e033f3bc6ec69e366383988cb0823284b6c7115d4e95cbe287c48e2c5c9f01d",
+      "headline": "Certain Electronic Control Units and Products Containing the Same; Notice of Institution of Investigation",
+      "description": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 5, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Honeywell Aerospace US LLC of Phoenix, Arizona. The complaint alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain electronic control units and products containing the…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25180/certain-electronic-control-units-and-products-containing-the-same-notice-of-institution-of"
+    },
+    {
+      "id": "a2f39fa8eebea78fab7e9349aab74df6a984cf2cb5383a3fe546353cda1b96e0",
+      "headline": "Certain Dynamic Random Access Memory (DRAM) Devices and Nand Flash Memory Devices, Products Containing the Same, and Components Thereof; Notice of Institution of Investigation",
+      "description": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 5, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Netlist, Inc. of Irvine, California. A supplement to the complaint was filed on November 23, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25179/certain-dynamic-random-access-memory-dram-devices-and-nand-flash-memory-devices-products-containing"
+    },
+    {
+      "id": "0a98695d32ba513e33913e9364105f3dc07953c1724a23784e8593080b17058d",
+      "headline": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; U.S. Trust and Estate Income Tax Returns and Related Forms, Schedules, Attachments, and Published Guidance",
+      "description": "The Department of the Treasury will submit the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on this request.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25264/agency-information-collection-activities-submission-for-omb-review-comment-request-us-trust-and"
+    },
+    {
+      "id": "bca4c74db02a009281785522b3ba7d1e009ab0f3945f7addf1014696a184fbbf",
+      "headline": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; U.S. Individual Income Tax Returns and Related Forms, Schedules, Attachments, and Published Guidance",
+      "description": "The Department of the Treasury will submit the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on this request.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25262/agency-information-collection-activities-submission-for-omb-review-comment-request-us-individual"
+    },
+    {
+      "id": "20c65b0f34b3aead79f34ebcfe63b98367281e90a529bfa3928a3abc31461f59",
+      "headline": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; U.S. Business Income Tax Returns and Related Forms, Schedules, Attachments, and Published Guidance",
+      "description": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25265/agency-information-collection-activities-submission-for-omb-review-comment-request-us-business"
+    },
     {
       "id": "2b86f50090df35e4cdd62fd10a517a096bd8161ac2753a05c7ded145a488ff4d",
       "headline": "Frank Elderson: Interview with Milano Finanza",
