@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-14T01:37:38Z",
+  "updatedAt": "2026-12-15T07:24:48Z",
   "featuredIds": [
-    "447ac90ef398639dbef4b9553b93f7bf24b6948d9d68096eddd040087752b76c",
-    "324d9248b1b3854ab2af2adbb0bd538f9162f23a3ca0eec8b857e2dae65131fd",
-    "0a98695d32ba513e33913e9364105f3dc07953c1724a23784e8593080b17058d"
+    "aca7c17a38d8de618f6bdc368cdec57754aaa9fd5dae48d6c4081779a9e45421",
+    "18002c828e01e2f41287b711774738b66c3d13fe244f498ea31563757f2f0ccf"
   ],
   "lastRun": {
-    "startedAt": "2026-12-14T01:37:36Z",
-    "completedAt": "2026-12-14T01:37:38Z",
-    "successfulSources": 4,
+    "startedAt": "2026-12-15T07:24:45Z",
+    "completedAt": "2026-12-15T07:24:48Z",
+    "successfulSources": 3,
     "sourceResults": [
       {
         "source": "bea",
@@ -18,7 +17,7 @@
       {
         "source": "ecb",
         "status": "success",
-        "items": 0
+        "items": 2
       },
       {
         "source": "european-commission",
@@ -27,13 +26,37 @@
       },
       {
         "source": "federal-register",
-        "status": "success",
-        "items": 10
+        "status": "failed",
+        "error": "Federal Register API response has an invalid format"
       }
     ],
-    "freshArticles": 10
+    "freshArticles": 2
   },
   "articles": [
+    {
+      "id": "aca7c17a38d8de618f6bdc368cdec57754aaa9fd5dae48d6c4081779a9e45421",
+      "headline": "ECB selects design for new euro banknotes",
+      "description": "Insights into our work on financial stability and payments and market infrastructures",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-14T16:40:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+    },
+    {
+      "id": "18002c828e01e2f41287b711774738b66c3d13fe244f498ea31563757f2f0ccf",
+      "headline": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "description": "The Governing Council had no objection to the proposed candidates. Pablo Hernández de Cos, Laurence Boone and Markus K. Brunnermeier are all persons of recognised standing and professional experience in monetary or banking matters as required by Article 283(2) of the Treaty on the Functioning of the European Union. Pablo Hernández de Cos is General Manager of the Bank for International Settlements, Laurence Boone head of Santander Corporate and Investment Banking France…",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-14T15:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+    },
     {
       "id": "d1c564bc20ae033a2760040c4b6681887f0e43d68d8ba45e7365ce44a71cc1b5",
       "headline": "Virginia Electric and Power Company (Doing Business as Dominion Energy Virginia); North Anna Site; Early Site Permit Renewal Application; Notice of Intent To Conduct Scoping Process and Prepare an Environmental Impact Statement",
