@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-15T07:24:48Z",
+  "updatedAt": "2026-12-16T04:40:18Z",
   "featuredIds": [
     "aca7c17a38d8de618f6bdc368cdec57754aaa9fd5dae48d6c4081779a9e45421",
     "18002c828e01e2f41287b711774738b66c3d13fe244f498ea31563757f2f0ccf"
   ],
   "lastRun": {
-    "startedAt": "2026-12-15T07:24:45Z",
-    "completedAt": "2026-12-15T07:24:48Z",
-    "successfulSources": 3,
+    "startedAt": "2026-12-16T04:40:18Z",
+    "completedAt": "2026-12-16T04:40:18Z",
+    "successfulSources": 2,
     "sourceResults": [
       {
         "source": "bea",
-        "status": "success",
-        "items": 0
+        "status": "failed",
+        "error": "HTTP Error 403: Forbidden"
       },
       {
         "source": "ecb",
         "status": "success",
-        "items": 2
+        "items": 0
       },
       {
         "source": "european-commission",
@@ -30,7 +30,7 @@
         "error": "Federal Register API response has an invalid format"
       }
     ],
-    "freshArticles": 2
+    "freshArticles": 0
   },
   "articles": [
     {
