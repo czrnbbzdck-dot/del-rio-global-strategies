@@ -1,18 +1,19 @@
 {
-  "updatedAt": "2026-12-16T04:40:18Z",
+  "updatedAt": "2026-12-16T19:48:56Z",
   "featuredIds": [
-    "aca7c17a38d8de618f6bdc368cdec57754aaa9fd5dae48d6c4081779a9e45421",
-    "18002c828e01e2f41287b711774738b66c3d13fe244f498ea31563757f2f0ccf"
+    "68a0d15922838b3c7913ef12963250ed5078eb8d535fba9ecb158569115e00bc",
+    "0eca0824844a65c8b8cb0928feee64936527c20a2a918fa6cd06027539b060f8",
+    "61ae9b02a5dd187267ab2bb36ca96e10f1f02698ec437dadd8aa092bc74b9644"
   ],
   "lastRun": {
-    "startedAt": "2026-12-16T04:40:18Z",
-    "completedAt": "2026-12-16T04:40:18Z",
-    "successfulSources": 2,
+    "startedAt": "2026-12-16T19:48:54Z",
+    "completedAt": "2026-12-16T19:48:56Z",
+    "successfulSources": 4,
     "sourceResults": [
       {
         "source": "bea",
-        "status": "failed",
-        "error": "HTTP Error 403: Forbidden"
+        "status": "success",
+        "items": 0
       },
       {
         "source": "ecb",
@@ -22,17 +23,125 @@
       {
         "source": "european-commission",
         "status": "success",
-        "items": 0
+        "items": 2
       },
       {
         "source": "federal-register",
-        "status": "failed",
-        "error": "Federal Register API response has an invalid format"
+        "status": "success",
+        "items": 8
       }
     ],
-    "freshArticles": 0
+    "freshArticles": 10
   },
   "articles": [
+    {
+      "id": "68a0d15922838b3c7913ef12963250ed5078eb8d535fba9ecb158569115e00bc",
+      "headline": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements; Draft Guidance for Industry; Availability",
+      "description": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry titled \"Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements.\" This draft guidance discusses stability considerations for drugs, addresses data to support the shelf life of a drug product and retest period or shelf life of its associated drug substance, includes recommendations for evaluation of the in-use stability of…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25598/stability-considerations-for-drug-substances-drug-products-and-associated-labeling-statements-draft"
+    },
+    {
+      "id": "0eca0824844a65c8b8cb0928feee64936527c20a2a918fa6cd06027539b060f8",
+      "headline": "Request for Information Related to Recordkeeping for Tax Return and Operational Report Requirements",
+      "description": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) is issuing this Request for Information (RFI) to solicit input on opportunities to reduce operational and tax-related recordkeeping burdens on alcohol industry members, while still obtaining information necessary to comply with Federal law and ensure appropriate tax payment. Specifically, TTB is seeking input on how the bureau may streamline or reduce recordkeeping requirements as they relate to operations and Federal…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25562/request-for-information-related-to-recordkeeping-for-tax-return-and-operational-report-requirements"
+    },
+    {
+      "id": "739bf8b9bf9acf51ff0cf2dd16d374bd732eef4e87f39ca42f6fb716b6edd9bf",
+      "headline": "Reporting of Securities Loans",
+      "description": "The Securities and Exchange Commission (the \"Commission\") is proposing amendments to a rule, under the Securities Exchange Act of 1934 (\"Exchange Act\"), that governs certain information reporting and dissemination requirements concerning loans of securities and that was adopted pursuant to a statutory mandate. Upon further evaluation, the Commission believes that the statutory purpose for the rule can be achieved in a manner that is less burdensome and that better balances…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25606/reporting-of-securities-loans"
+    },
+    {
+      "id": "4d30e911dc49f587e939d9188fbec3ddcafb5a7006e669f601a1de2486f7041c",
+      "headline": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
+      "description": "On November 3, 2026, the Secretary of Commerce initiated an investigation to determine the effects on the national security of imports of batteries and their derivatives. For purposes of this investigation, the scope includes batteries and their parts and components, as well as battery energy storage systems, including items used to connect batteries and battery energy storage systems to end-use electrical systems or the electrical grid such as inverters or other power…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "Global",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of"
+    },
+    {
+      "id": "d23371f3ff08a74aee9c05b922151bc6e01cae69592925ee5c6c64122eaee20c",
+      "headline": "Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators; Guidance for Industry and Food and Drug Administration Staff; Availability",
+      "description": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators.\" This guidance document provides a compliance policy for and information about certain devices regulated under the Federal Food, Drug, and Cosmetic Act (FD&C Act), specifically: surgical N95 respirators and N95 filtering facepiece respirators (FFRs) (FDA…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25589/compliance-policy-regarding-premarket-and-other-requirements-for-certain-niosh-approved"
+    },
+    {
+      "id": "bc039c8002e3a46ba0719ccfb9a894f672fa32565fb9bdda76b39060446f402c",
+      "headline": "Agency Information Collection Activities; Comment Request; Gaining Early Awareness and Readiness for Undergraduate Programs (GEAR UP) Financial Status and Program Performance Final Report",
+      "description": "In accordance with the Paperwork Reduction Act (PRA) of 1995, the Department is proposing an extension without change of a currently approved information collection request (ICR).",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25583/agency-information-collection-activities-comment-request-gaining-early-awareness-and-readiness-for"
+    },
+    {
+      "id": "d078390adb1d393b8924d89d3a2772c92cd0f8b79ad3e065524ca42e47501b91",
+      "headline": "Agency Information Collection Activities; Comment Request; Direct Loan, FFEL, Perkins and TEACH Grant Total and Permanent Disability Discharge Application and Related Forms",
+      "description": "In accordance with the Paperwork Reduction Act (PRA) of 1995, the Department is proposing an extension without change of a currently approved information collection request (ICR).",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25595/agency-information-collection-activities-comment-request-direct-loan-ffel-perkins-and-teach-grant"
+    },
+    {
+      "id": "61ae9b02a5dd187267ab2bb36ca96e10f1f02698ec437dadd8aa092bc74b9644",
+      "headline": "EU and India sign landmark Free Trade Agreement",
+      "description": "European Commission Press release Brussels, 16 Dec 2026 Today, the EU and India signed their historic free trade agreement (FTA) at the EU-India Leaders' meeting in Brussels, marking a major step forward for one of the EU's most important strategic partnerships.",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-15T23:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+    },
+    {
+      "id": "6b03a6eb263da0b31b7aad3461fe7b4f8a713415480a296bfa57da9ba20f6e53",
+      "headline": "Commission decides to refer Portugal to the Court of Justice of the European Union for failing to transpose the Directive on reducing reporting requirements for businesses",
+      "description": "European Commission Press release Brussels, 16 Dec 2026 Today, the European Commission decided to refer Portugal (INFR(2026)0129) to the Court of Justice of the European Union for failing to notify the measures transposing the obligations of Directive (EU) 2024/2839, with a request to impose financial penalties.",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-15T23:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2691"
+    },
     {
       "id": "aca7c17a38d8de618f6bdc368cdec57754aaa9fd5dae48d6c4081779a9e45421",
       "headline": "ECB selects design for new euro banknotes",
