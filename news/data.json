@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T19:48:56Z",
+  "updatedAt": "2026-12-17T02:05:04Z",
   "featuredIds": [
-    "68a0d15922838b3c7913ef12963250ed5078eb8d535fba9ecb158569115e00bc",
-    "0eca0824844a65c8b8cb0928feee64936527c20a2a918fa6cd06027539b060f8",
-    "61ae9b02a5dd187267ab2bb36ca96e10f1f02698ec437dadd8aa092bc74b9644"
+    "739bf8b9bf9acf51ff0cf2dd16d374bd732eef4e87f39ca42f6fb716b6edd9bf",
+    "4d30e911dc49f587e939d9188fbec3ddcafb5a7006e669f601a1de2486f7041c",
+    "d23371f3ff08a74aee9c05b922151bc6e01cae69592925ee5c6c64122eaee20c"
   ],
   "lastRun": {
-    "startedAt": "2026-12-16T19:48:54Z",
-    "completedAt": "2026-12-16T19:48:56Z",
+    "startedAt": "2026-12-17T02:05:03Z",
+    "completedAt": "2026-12-17T02:05:04Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -23,7 +23,7 @@
       {
         "source": "european-commission",
         "status": "success",
-        "items": 2
+        "items": 0
       },
       {
         "source": "federal-register",
@@ -31,7 +31,7 @@
         "items": 8
       }
     ],
-    "freshArticles": 10
+    "freshArticles": 8
   },
   "articles": [
     {
