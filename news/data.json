@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T02:05:04Z",
+  "updatedAt": "2026-12-17T16:19:23Z",
   "featuredIds": [
-    "739bf8b9bf9acf51ff0cf2dd16d374bd732eef4e87f39ca42f6fb716b6edd9bf",
-    "4d30e911dc49f587e939d9188fbec3ddcafb5a7006e669f601a1de2486f7041c",
-    "d23371f3ff08a74aee9c05b922151bc6e01cae69592925ee5c6c64122eaee20c"
+    "93c39d13077ef614bbccb5a5dd7873f8971509d70eea0487b63ba5c6706b90a3",
+    "5985da0559015384b321ff6343e267524c8527dee755c55c3c99a09f9038c532",
+    "73acc330b1554c9ddc251f9f4c2799a7cf1943401870eab3da470f6be11b2f58"
   ],
   "lastRun": {
-    "startedAt": "2026-12-17T02:05:03Z",
-    "completedAt": "2026-12-17T02:05:04Z",
+    "startedAt": "2026-12-17T16:19:20Z",
+    "completedAt": "2026-12-17T16:19:23Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -18,22 +18,166 @@
       {
         "source": "ecb",
         "status": "success",
-        "items": 0
+        "items": 2
       },
       {
         "source": "european-commission",
         "status": "success",
-        "items": 0
+        "items": 2
       },
       {
         "source": "federal-register",
         "status": "success",
-        "items": 8
+        "items": 9
       }
     ],
-    "freshArticles": 8
+    "freshArticles": 13
   },
   "articles": [
+    {
+      "id": "93c39d13077ef614bbccb5a5dd7873f8971509d70eea0487b63ba5c6706b90a3",
+      "headline": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
+      "description": "European Commission Press release Brussels, 17 Dec 2026 Today, the European Commission adopted the tentative allocation under the second call for the Security Action for Europe (SAFE) instrument. The financial support provided under the second call will help Member States to further boost the EU's defence capabilities, address critical capability gaps and to purchase defence products together.",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-17T14:35:50Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877"
+    },
+    {
+      "id": "15e8520af5cd8c4c2dfaba1c78a291de83221b32c5e4d04689578347ad016def",
+      "headline": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "description": "Inflation declined to 3.7 per cent in November, from 4.0 per cent in October. The rise in energy prices remained the most important driver of inflation, despite slowing to 17.9 per cent, from 21.0 per cent in October. Diesel and petrol prices came down in November owing to lower oil prices and refining margins, while gas and electricity prices rose further. Inflation excluding energy edged down to 2.2 per cent in November, from 2.3 per cent in October. Food price inflation…",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-17T14:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+    },
+    {
+      "id": "1c186776980674c942284f50b142f1fdb71cd1c01982d1363725ba6995b5b5f2",
+      "headline": "Monetary policy decisions",
+      "description": "The new Eurosystem staff projections see headline inflation averaging 3.1% in 2026 and 2027, 2.3% in 2028 and 2.0% in 2029. For inflation excluding energy and food, staff expect 2.4% in 2026, 2.8% in 2027, 2.4% in 2028 and 2.3% in 2029. The inflation path has been revised up compared with the September projections, mainly reflecting persistently higher energy prices, which also gradually feed into higher core inflation. Staff project the economy to grow by 1.1% in 2026 and…",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-17T13:15:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "id": "5f9002496c8a703f3f05a2cf819ba2e00dd7ae7a41065dbac23b2881aaab3ad2",
+      "headline": "Commission proposes amendments to support farmers facing energy crisis and water scarcity",
+      "description": "European Commission Press release Brussels, 17 Dec 2026 The European Commission is today proposing targeted amendments to the Common Agricultural Policy (CAP) for 2023-2027.",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-17T08:49:50Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869"
+    },
+    {
+      "id": "5985da0559015384b321ff6343e267524c8527dee755c55c3c99a09f9038c532",
+      "headline": "Regulation A: Extensions of Credit by Federal Reserve Banks",
+      "description": "The Board of Governors of the Federal Reserve System (\"Board\") has adopted final amendments to its Regulation A to reflect the Board's approval of an increase in the rate for primary credit at each Federal Reserve Bank. The secondary credit rate at each Reserve Bank automatically increased by formula as a result of the Board's primary credit rate action.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25721/regulation-a-extensions-of-credit-by-federal-reserve-banks"
+    },
+    {
+      "id": "9c1c24794de758f14a86790dc3d410f277218523172f66d00a3eff9f1533129c",
+      "headline": "Proposed Extension of Information Collection; Producer Price Index Survey",
+      "description": "The Department of Labor, as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre-clearance consultation program to provide the general public and Federal agencies with an opportunity to comment on proposed and/or continuing collections of information in accordance with the Paperwork Reduction Act of 1995. This program helps to ensure that requested data can be provided in the desired format, reporting burden (time and financial resources)…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25732/proposed-extension-of-information-collection-producer-price-index-survey"
+    },
+    {
+      "id": "6dd9985291c5eca2fe134b8e8e84b98430b1e0c6aae1b43a5da38d200f61ffb5",
+      "headline": "Personal Protective Equipment for General Industry; Extension of the Office of Management and Budget's (OMB) Approval of Information Collection (Paperwork) Requirements",
+      "description": "OSHA solicits public comments concerning the proposal to extend the Office of Management and Budget's (OMB) approval of the information collection requirements specified in the Personal Protective Equipment for General Industry.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25737/personal-protective-equipment-for-general-industry-extension-of-the-office-of-management-and-budgets"
+    },
+    {
+      "id": "926cbcae73c8f22840afab0931ef856d9cb583896569e8b36311528bfe3d9fdd",
+      "headline": "Partial Approval and Partial Disapproval of Air Quality State Implementation Plans; Arizona; Prevention of Significant Deterioration Infrastructure Requirements for the 2012 Fine Particulate Matter National Ambient Air Quality Standard",
+      "description": "The U.S. Environmental Protection Agency (EPA) is taking final action to partially approve and partially disapprove a revision to the Arizona State Implementation Plan (SIP) as meeting the requirements of the Clean Air Act (CAA) for the implementation, maintenance, and enforcement of the 2012 fine particulate matter (PM 2.5 ) national ambient air quality standard (NAAQS or \"standards\"). The EPA is approving the portions of Arizona's submission addressing prevention of…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25688/partial-approval-and-partial-disapproval-of-air-quality-state-implementation-plans-arizona"
+    },
+    {
+      "id": "73acc330b1554c9ddc251f9f4c2799a7cf1943401870eab3da470f6be11b2f58",
+      "headline": "Export Trade Certificate of Review",
+      "description": "The Secretary of Commerce, through Economic & Trade Analysis (ETA), International Trade Administration, has received an application for an amended Export Trade Certificate of Review (Certificate). This notice summarizes the proposed amendment and seeks public comments on whether the Certificate should be issued.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25666/export-trade-certificate-of-review"
+    },
+    {
+      "id": "faadcbcb57b0c3f26c2e0fe016e697a68828d0131f37d5f2ed9578ad2a517d3d",
+      "headline": "Clean Air Act Tribal Minor New Source Review Permit Issued to Navajo Transitional Energy Company, LLC, for the NTEC Energy Generation Plant, LLC",
+      "description": "This document announces that the U.S. Environmental Protection Agency (EPA), Region 9, made a final decision to issue, in accordance with the Clean Air Act (CAA), a Tribal Minor New Source Review (NSR) permit to Navajo Transitional Energy Company, LLC (NTEC), for the NTEC Energy Generation Plant, LLC (NEGP), under the CAA's Tribal Minor NSR Program. This permit authorizes the construction and operation of a new natural gas-fired power plant in Waterflow, New Mexico, on the…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25697/clean-air-act-tribal-minor-new-source-review-permit-issued-to-navajo-transitional-energy-company-llc"
+    },
+    {
+      "id": "8cce0773bc8ca55147ffff20c386af20e2ccdf6d520f315b93f31d8d373a265e",
+      "headline": "Certain Steel Nails From the Socialist Republic of Vietnam: Continuation of Countervailing Duty Order",
+      "description": "As a result of the determinations by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC) that revocation of the countervailing duty (CVD) order on certain steel nails (nails) from the Socialist Republic of Vietnam (Vietnam) would likely lead to the continuation or recurrence of countervailable subsidies, and material injury to an industry in the United States, Commerce is publishing a notice of continuation of this CVD order.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25714/certain-steel-nails-from-the-socialist-republic-of-vietnam-continuation-of-countervailing-duty-order"
+    },
+    {
+      "id": "acb26413d7891824dbd548fc1060a9d16e3eca5445dcc32a2c91fe3401ded2d5",
+      "headline": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+      "description": "The Securities and Exchange Commission (\"Commission\" or \"SEC\") proposes to amend the net capital, customer protection, books and records, reporting, notification, and securities count rules for broker-dealers under the Securities Exchange Act of 1934 (\"Exchange Act\"). The Commission is also proposing an additional customer protection rule for broker-dealers specific to non-security crypto assets. Together, these two parts of the proposal would include updates to the…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security"
+    },
     {
       "id": "68a0d15922838b3c7913ef12963250ed5078eb8d535fba9ecb158569115e00bc",
       "headline": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements; Draft Guidance for Industry; Availability",
