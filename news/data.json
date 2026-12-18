@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T16:19:23Z",
+  "updatedAt": "2026-12-18T01:16:45Z",
   "featuredIds": [
-    "93c39d13077ef614bbccb5a5dd7873f8971509d70eea0487b63ba5c6706b90a3",
-    "5985da0559015384b321ff6343e267524c8527dee755c55c3c99a09f9038c532",
-    "73acc330b1554c9ddc251f9f4c2799a7cf1943401870eab3da470f6be11b2f58"
+    "15e8520af5cd8c4c2dfaba1c78a291de83221b32c5e4d04689578347ad016def",
+    "9c1c24794de758f14a86790dc3d410f277218523172f66d00a3eff9f1533129c",
+    "8cce0773bc8ca55147ffff20c386af20e2ccdf6d520f315b93f31d8d373a265e"
   ],
   "lastRun": {
-    "startedAt": "2026-12-17T16:19:20Z",
-    "completedAt": "2026-12-17T16:19:23Z",
+    "startedAt": "2026-12-18T01:16:42Z",
+    "completedAt": "2026-12-18T01:16:45Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -18,7 +18,7 @@
       {
         "source": "ecb",
         "status": "success",
-        "items": 2
+        "items": 1
       },
       {
         "source": "european-commission",
@@ -31,7 +31,7 @@
         "items": 9
       }
     ],
-    "freshArticles": 13
+    "freshArticles": 12
   },
   "articles": [
     {
