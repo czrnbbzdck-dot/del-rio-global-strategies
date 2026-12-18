@@ -1,39 +1,279 @@
 {
-  "updatedAt": "2026-12-18T01:16:45Z",
+  "updatedAt": "2026-12-18T16:06:10Z",
   "featuredIds": [
-    "15e8520af5cd8c4c2dfaba1c78a291de83221b32c5e4d04689578347ad016def",
-    "9c1c24794de758f14a86790dc3d410f277218523172f66d00a3eff9f1533129c",
-    "8cce0773bc8ca55147ffff20c386af20e2ccdf6d520f315b93f31d8d373a265e"
+    "8af52f8cf0eaf5ebab8576ba7c83d896a833d8cf826a559267fa0a6efbe50e1d",
+    "0041b60e8b8728bbf21b457e101900d2e9ced7e0dbe55f1c55242361e7e02bc1",
+    "7214e3fa48e26697a16356e9334a8b2c39f7a5cc8dd0ae56f34e4a2aeacdd89c"
   ],
   "lastRun": {
-    "startedAt": "2026-12-18T01:16:42Z",
-    "completedAt": "2026-12-18T01:16:45Z",
+    "startedAt": "2026-12-18T16:06:06Z",
+    "completedAt": "2026-12-18T16:06:10Z",
     "successfulSources": 4,
     "sourceResults": [
       {
         "source": "bea",
         "status": "success",
-        "items": 0
+        "items": 1
       },
       {
         "source": "ecb",
         "status": "success",
-        "items": 1
+        "items": 2
       },
       {
         "source": "european-commission",
         "status": "success",
-        "items": 2
+        "items": 1
       },
       {
         "source": "federal-register",
         "status": "success",
-        "items": 9
+        "items": 16
       }
     ],
-    "freshArticles": 12
+    "freshArticles": 20
   },
   "articles": [
+    {
+      "id": "8af52f8cf0eaf5ebab8576ba7c83d896a833d8cf826a559267fa0a6efbe50e1d",
+      "headline": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
+      "description": "European Commission Press release Brussels, 18 Dec 2026 Today, the European Union and the United Kingdom have reached an agreement securing fishing opportunities for the EU fleet of around 337,248 tonnes, with an estimated value of more than €1.55 billion based on EU wholesale prices.",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-18T14:01:51Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885"
+    },
+    {
+      "id": "b3c0dd7ff87b09e1e1eced9d3284a8de4f46c1990a536d6ba92f613fbc13c2b5",
+      "headline": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "description": "On 27 November 2026 the Governing Council decided to accept the Bank of Greece’s revised in- house credit assessment system (ICAS) within the Eurosystem credit assessment framework ( ECAF ) and the Greek additional credit claims (ACC) framework as of 1 January 2027. ICASs operated by national central banks (NCBs) are an important source of credit assessments in the implementation of Eurosystem monetary policy collateralised credit operations.",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-18T14:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+    },
+    {
+      "id": "0041b60e8b8728bbf21b457e101900d2e9ced7e0dbe55f1c55242361e7e02bc1",
+      "headline": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "description": "The U.S. current-account deficit resulting from international economic transactions widened by $101.5 billion, or 39.0 percent, to $361.4 billion in the third quarter of 2026, according to statistics released today by the U.S. Bureau of Economic Analysis. The revised second-quarter deficit was $260.0 billion. The third-quarter deficit was 4.4 percent of current-dollar gross domestic product, up from 3.2 percent in the second quarter. The U.S. net international investment…",
+      "source": "U.S. Bureau of Economic Analysis",
+      "sourceUrl": "https://www.bea.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-18T13:30:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
+    },
+    {
+      "id": "1034956f8fa3a1d252788109c956dd511ef3a9b81fd11474bd01068ff5e35312",
+      "headline": "ECB wage tracker at 2.7% in 2027",
+      "description": "Overall, the ECB wage tracker may be subject to revision, and the forward-looking component should not be interpreted as a forecast, as it only captures information that is currently available for active collective bargaining agreements. Moreover, the ECB wage tracker does not perfectly track the indicator of negotiated wage growth, which is aggregated for the euro area based on country-level data on negotiated wage growth (see Chart 1, left panel). Therefore, deviations…",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-18T09:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+    },
+    {
+      "id": "7214e3fa48e26697a16356e9334a8b2c39f7a5cc8dd0ae56f34e4a2aeacdd89c",
+      "headline": "Treatment of Certain Emergency Amendments in the Capital Adequacy Rule",
+      "description": "The NCUA Board (Board) is issuing a final rule adopting as final the revisions to the capital adequacy rule, initially made under three interim final rules (IFRs) published in the Federal Register on May 28, 2020, April 19, 2021, and February 28, 2022. The Board is removing obsolete provisions from the NCUA's regulations that have lapsed under the terms of the IFRs.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25860/treatment-of-certain-emergency-amendments-in-the-capital-adequacy-rule"
+    },
+    {
+      "id": "8cf790835442cd9449386cbc1aacd95ee869e5ccb15557ea3182f0efe191bdfc",
+      "headline": "Request Notice: Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade, S/V KITABU",
+      "description": "The Secretary of Transportation, as represented by MARAD, is authorized to make determinations regarding the coastwise use of foreign built; certain U.S. built; and U.S. and foreign rebuilt vessels that solely carry no more than twelve passengers for hire. MARAD has received such a determination request and is publishing this notice to solicit comments to assist with determining whether the proposed use of the vessel set forth in the request would have an adverse effect on…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25802/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-sv"
+    },
+    {
+      "id": "4a42484b761e1876d201e1e9c4fd4b26c54759879d4d861ec6169a39875326b0",
+      "headline": "Request Notice: Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade, S/V Kairos",
+      "description": "The Secretary of Transportation, as represented by MARAD, is authorized to make determinations regarding the coastwise use of foreign built; certain U.S. built; and U.S. and foreign rebuilt vessels that solely carry no more than twelve passengers for hire. MARAD has received such a determination request and is publishing this notice to solicit comments to assist with determining whether the proposed use of the vessel set forth in the request would have an adverse effect on…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25820/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-sv"
+    },
+    {
+      "id": "a7a9ca2924b831d3750d76acdffe3508051e433544afc0c54d02127836e3cd71",
+      "headline": "Request Notice: Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade, S/V EXIT PLAN",
+      "description": "The Secretary of Transportation, as represented by MARAD, is authorized to make determinations regarding the coastwise use of foreign built; certain U.S. built; and U.S. and foreign rebuilt vessels that solely carry no more than twelve passengers for hire. MARAD has received such a determination request and is publishing this notice to solicit comments to assist with determining whether the proposed use of the vessel set forth in the request would have an adverse effect on…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25804/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-sv-exit"
+    },
+    {
+      "id": "a8c1f2886505bff308b336012de04d1d8b22be9f7c416277f5a1b8aafdd02aba",
+      "headline": "Request Notice: Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade, M/V TRANQUILO",
+      "description": "The Secretary of Transportation, as represented by MARAD, is authorized to make determinations regarding the coastwise use of foreign built; certain U.S. built; and U.S. and foreign rebuilt vessels that solely carry no more than twelve passengers for hire. MARAD has received such a determination request and is publishing this notice to solicit comments to assist with determining whether the proposed use of the vessel set forth in the request would have an adverse effect on…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25803/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-mv"
+    },
+    {
+      "id": "57889c416c7e539462a34114f7cfd6064510e585d3c128a7170ada934170ba5a",
+      "headline": "Request Notice: Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade, M/V The South",
+      "description": "The Secretary of Transportation, as represented by MARAD, is authorized to make determinations regarding the coastwise use of foreign built; certain U.S. built; and U.S. and foreign rebuilt vessels that solely carry no more than twelve passengers for hire. MARAD has received such a determination request and is publishing this notice to solicit comments to assist with determining whether the proposed use of the vessel set forth in the request would have an adverse effect on…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25819/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-mv-the"
+    },
+    {
+      "id": "c5481f6893ce8b86e17b9c6069bcaa39931592224672704e84d28995634f6c06",
+      "headline": "Request Notice: Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade, M/V MY NORDLYS",
+      "description": "The Secretary of Transportation, as represented by MARAD, is authorized to make determinations regarding the coastwise use of foreign built; certain U.S. built; and U.S. and foreign rebuilt vessels that solely carry no more than twelve passengers for hire. MARAD has received such a determination request and is publishing this notice to solicit comments to assist with determining whether the proposed use of the vessel set forth in the request would have an adverse effect on…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25806/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-mv-my"
+    },
+    {
+      "id": "e48b0a2ae47f135175d5b8e2ad8ef2d0c146831d6b68c5aadd61ce47f1104607",
+      "headline": "Request Notice: Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade, M/V HARVESTER",
+      "description": "The Secretary of Transportation, as represented by MARAD, is authorized to make determinations regarding the coastwise use of foreign built; certain U.S. built; and U.S. and foreign rebuilt vessels that solely carry no more than twelve passengers for hire. MARAD has received such a determination request and is publishing this notice to solicit comments to assist with determining whether the proposed use of the vessel set forth in the request would have an adverse effect on…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25808/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-mv"
+    },
+    {
+      "id": "41de2ce573553428b86d32eb11fb09e1919efb08c1d12a61df75f996475261f4",
+      "headline": "Request Notice: Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade, M/V EXCALIBUR",
+      "description": "The Secretary of Transportation, as represented by MARAD, is authorized to make determinations regarding the coastwise use of foreign built; certain U.S. built; and U.S. and foreign rebuilt vessels that solely carry no more than twelve passengers for hire. MARAD has received such a determination request and is publishing this notice to solicit comments to assist with determining whether the proposed use of the vessel set forth in the request would have an adverse effect on…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25821/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-mv"
+    },
+    {
+      "id": "2b8b31fe6d903fbf4f983d14420735cd93e7b55004f7df4c5f35293763ad091d",
+      "headline": "Request Notice: Use of Foreign-Built Small Passenger Vessel in United States Coastwise Trade, M/V DRALION",
+      "description": "The Secretary of Transportation, as represented by MARAD, is authorized to make determinations regarding the coastwise use of foreign built; certain U.S. built; and U.S. and foreign rebuilt vessels that solely carry no more than twelve passengers for hire. MARAD has received such a determination request and is publishing this notice to solicit comments to assist with determining whether the proposed use of the vessel set forth in the request would have an adverse effect on…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25809/request-notice-use-of-foreign-built-small-passenger-vessel-in-united-states-coastwise-trade-mv"
+    },
+    {
+      "id": "d6f2207f6522b7f1182a656385b2e1d93596f6eeb3a9e43a3ae53afe98e9f9fa",
+      "headline": "Quarterly IRS Interest Rates Used in Calculating Interest on Overdue Accounts and Refunds of Customs Duties",
+      "description": "This notice advises the public that the quarterly Internal Revenue Service interest rates used to calculate interest on overdue accounts (underpayments) and refunds (overpayments) of customs duties will increase from the previous quarter. For the calendar quarter beginning January 1, 2027, the interest rates for underpayments will be 8 percent for both corporations and non-corporations. The interest rate for overpayments will be 8 percent for non-corporations and 7 percent…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25815/quarterly-irs-interest-rates-used-in-calculating-interest-on-overdue-accounts-and-refunds-of-customs"
+    },
+    {
+      "id": "df9279bef3d99be1cdb2c2070ee68f7d29353635ff5b74fd3b80bfba7274a8e7",
+      "headline": "NextEra Energy Seabrook, LLC; Seabrook Independent Spent Fuel Storage Installation; Exemption",
+      "description": "The U.S. Nuclear Regulatory Commission (NRC) issued an exemption to NextEra Energy Seabrook, LLC (NextEra or the licensee), for the Seabrook independent spent fuel storage installation (ISFSI). The exemption allows the Seabrook ISFSI to deviate from certain requirements of the NRC Certificate of Compliance (CoC) No. 1032, Amendment No. 7, which became effective on September 25, 2024, as published in the Federal Register on July 12, 2024, and allow loading and storage of…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25832/nextera-energy-seabrook-llc-seabrook-independent-spent-fuel-storage-installation-exemption"
+    },
+    {
+      "id": "10e76fcb5c911f4b1fea7f5d76cd09ce41d9f44f08f0a834076727a5e8a2caeb",
+      "headline": "Current Expected Credit Losses",
+      "description": "The NCUA Board (Board) is issuing a final rule to correct technical problems and improve clarity regarding the NCUA's current executive expected credit losses (CECL) accounting methodology.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25862/current-expected-credit-losses"
+    },
+    {
+      "id": "4bcb5bd1efb2584f9d5618a4274d90aec3931a2dea33a2e319291f6668c4f431",
+      "headline": "Certain Organ Preservation Systems and Components Thereof; Notice of Institution of Investigation",
+      "description": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 6, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Paragonix Technologies, Inc. of Waltham, Massachusetts. A letter supplementing the complaint was filed on November 27, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25776/certain-organ-preservation-systems-and-components-thereof-notice-of-institution-of-investigation"
+    },
+    {
+      "id": "036d5e786db2ffb8abf33f2493ecdb819c14dffd895940e1be3b0e597c47ab3a",
+      "headline": "Certain Handheld Three Dimensional (“3D”) Drawing Devices; Notice of Institution of Investigation",
+      "description": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 6, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of WobbleWorks, Inc. of New York, New York. Supplements to the complaint were filed on November 20, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25779/certain-handheld-three-dimensional-3d-drawing-devices-notice-of-institution-of-investigation"
+    },
+    {
+      "id": "421a0f5c8111f7ecdb987896145fff9f697ac694d1f2b7dd601db0fbf397af7e",
+      "headline": "Allowance for Loan and Lease Losses Methodologies and Documentation for Federally Insured Credit Unions",
+      "description": "The NCUA Board (Board) is rescinding its Interpretive Ruling and Policy Statement (IRPS) 02-3 regarding allowance for loan and lease losses (ALLL) methodologies and documentation for federally insured credit unions (FICUs). IRPS 02-3 has been fully preempted and replaced by the Interagency Policy Statement on Allowances for Credit Losses (Interagency Policy Statement), which provided that the NCUA would rescind IRPS 02-3 when the Interagency Policy Statement became…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25863/allowance-for-loan-and-lease-losses-methodologies-and-documentation-for-federally-insured-credit"
+    },
     {
       "id": "93c39d13077ef614bbccb5a5dd7873f8971509d70eea0487b63ba5c6706b90a3",
       "headline": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
