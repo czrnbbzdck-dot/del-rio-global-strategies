@@ -1,39 +1,135 @@
 {
-  "updatedAt": "2026-12-19T01:03:11Z",
+  "updatedAt": "2026-12-19T15:23:52Z",
   "featuredIds": [
     "b3c0dd7ff87b09e1e1eced9d3284a8de4f46c1990a536d6ba92f613fbc13c2b5",
     "0041b60e8b8728bbf21b457e101900d2e9ced7e0dbe55f1c55242361e7e02bc1",
     "d6f2207f6522b7f1182a656385b2e1d93596f6eeb3a9e43a3ae53afe98e9f9fa"
   ],
   "lastRun": {
-    "startedAt": "2026-12-19T01:03:07Z",
-    "completedAt": "2026-12-19T01:03:11Z",
+    "startedAt": "2026-12-19T15:23:50Z",
+    "completedAt": "2026-12-19T15:23:52Z",
     "successfulSources": 4,
     "sourceResults": [
       {
         "source": "bea",
         "status": "success",
-        "items": 1
+        "items": 0
       },
       {
         "source": "ecb",
         "status": "success",
-        "items": 2
+        "items": 0
       },
       {
         "source": "european-commission",
         "status": "success",
-        "items": 1
+        "items": 0
       },
       {
         "source": "federal-register",
         "status": "success",
-        "items": 16
+        "items": 8
       }
     ],
-    "freshArticles": 20
+    "freshArticles": 8
   },
   "articles": [
+    {
+      "id": "d3cd2dc24e8bd999774e374af26d5b285713e4585db17f6c3a616644997344af",
+      "headline": "Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
+      "description": "The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a final guidance titled \"Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue- Based Products (HCT/Ps).\" FDA is issuing this guidance to assist establishments that make donor eligibility determinations for donors of human cells, tissues, and cellular and tissue-based products, with recommendations for…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25936/recommendations-to-reduce-the-risk-of-transmission-of-mycobacterium-tuberculosis-mtb-by-human-cells"
+    },
+    {
+      "id": "012ea5a2b0dfe2055ac53cfa061c80868b7a40f7fdf55f489e1863d9891062c9",
+      "headline": "Recommendations To Reduce the Risk of Transmission of Disease Agents Associated With Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
+      "description": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a final guidance titled \"Recommendations To Reduce the Risk of Transmission of Disease Agents Associated with Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps).\" FDA is issuing this guidance to provide establishments making donor eligibility determinations with recommendations to reduce the risk of transmission of disease agents associated with sepsis by…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25935/recommendations-to-reduce-the-risk-of-transmission-of-disease-agents-associated-with-sepsis-by-human"
+    },
+    {
+      "id": "fb88961a637744b295eb9976273044bcc3ee3f65b4fb4ee8e256af67dfbdd8b6",
+      "headline": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Greater Than or Equal to 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
+      "description": "NMFS is opening directed fishing for Pacific cod by catcher vessels (CVs) greater than or equal to 50 feet (ft; 15.2 meters (m)) length overall using hook-and-line (HAL) gear in the Central Regulatory Area of the Gulf of Alaska (CGOA). This action is necessary to prevent the underharvest of, and to achieve the full use of, the 2026 total allowable catch (TAC) of Pacific cod allocated to CVs greater than or equal to 50 ft (15.2 m) length overall using HAL gear in the CGOA.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25944/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-greater-than-or"
+    },
+    {
+      "id": "e2195aca8f8f7a43a9b6c6357f56d27211355e76272e745538de577db0f14818",
+      "headline": "Energy Northwest New Nuclear, LLC; Cascade Advanced Energy Generating Station; Exemption",
+      "description": "The U.S. Nuclear Regulatory Commission (NRC) is issuing an exemption in response to a November 17, 2026, request from Energy Northwest New Nuclear, LLC (ENNN), from certain requirements of NRC regulations pertaining to the submission of a construction permit application.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25885/energy-northwest-new-nuclear-llc-cascade-advanced-energy-generating-station-exemption"
+    },
+    {
+      "id": "c02575a1e7eb190f122def09e0ad85448c41cb7e04081ad413fed62f2c86bf0f",
+      "headline": "Duke Energy Progress, LLC.; Brunswick Steam Electric Plant, Units 1 and 2; Subsequent License Renewal Application",
+      "description": "The U.S. Nuclear Regulatory Commission (NRC, the Commission) is considering an application for the subsequent license renewal of Renewed Facility Operating License Nos. DPR-71 and DPR-62, which authorizes Duke Energy Progress, LLC, (DEP, the applicant) to operate Brunswick Steam Electric Plant (BSEP), Units 1 and 2. The current operating license for Brunswick Steam Electric Plant, Unit 1, expires on September 8, 2036, and Unit 2 expires on December 27, 2034. Because the…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25952/duke-energy-progress-llc-brunswick-steam-electric-plant-units-1-and-2-subsequent-license-renewal"
+    },
+    {
+      "id": "a33c7837411b40cd45722a52d1a3ffc97e640a21c505eb5c443f0a4d9d143c24",
+      "headline": "Certain Mammography Systems With Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tubes; Notice of Institution of Investigation",
+      "description": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 16, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Hologic, Inc. of Marlborough, Massachusetts. A supplement was filed on November 19, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25934/certain-mammography-systems-with-focal-spot-compensation-technology-and-components-thereof-including"
+    },
+    {
+      "id": "beab6c073a2db3673958ec8f02663dd166b7e5697db7bcf404537d019e8972ac",
+      "headline": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; NOAA Financial Assistance Performance Progress Reports",
+      "description": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. This notice pertains to a revision and extension of the approved collection of information for NOAA Financial Assistance Performance Progress Reports.…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25890/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for"
+    },
+    {
+      "id": "70510c17b150938e2433e360c332e2bc299170c47289783fad2db5e63568a17d",
+      "headline": "Administrative Declaration of an Economic Injury Disaster for the State of NEW JERSEY",
+      "description": "This is notice of an Economic Injury Disaster Loan (EIDL) declaration for the state of NEW JERSEY dated December 16, 2026. Incident: Union County Fire.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25948/administrative-declaration-of-an-economic-injury-disaster-for-the-state-of-new-jersey"
+    },
     {
       "id": "8af52f8cf0eaf5ebab8576ba7c83d896a833d8cf826a559267fa0a6efbe50e1d",
       "headline": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
