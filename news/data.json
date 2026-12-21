@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-21T00:56:59Z",
+  "updatedAt": "2026-12-21T19:41:47Z",
   "featuredIds": [
-    "b3c0dd7ff87b09e1e1eced9d3284a8de4f46c1990a536d6ba92f613fbc13c2b5",
-    "0041b60e8b8728bbf21b457e101900d2e9ced7e0dbe55f1c55242361e7e02bc1",
-    "d6f2207f6522b7f1182a656385b2e1d93596f6eeb3a9e43a3ae53afe98e9f9fa"
+    "f5a2e9e44257ddfa220853ce96f5ca966d3fb647693268a0becad63fcb0247a7",
+    "d3cd2dc24e8bd999774e374af26d5b285713e4585db17f6c3a616644997344af",
+    "a33c7837411b40cd45722a52d1a3ffc97e640a21c505eb5c443f0a4d9d143c24"
   ],
   "lastRun": {
-    "startedAt": "2026-12-21T00:56:58Z",
-    "completedAt": "2026-12-21T00:56:59Z",
+    "startedAt": "2026-12-21T19:41:42Z",
+    "completedAt": "2026-12-21T19:41:47Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -18,7 +18,7 @@
       {
         "source": "ecb",
         "status": "success",
-        "items": 0
+        "items": 2
       },
       {
         "source": "european-commission",
@@ -31,9 +31,33 @@
         "items": 8
       }
     ],
-    "freshArticles": 8
+    "freshArticles": 10
   },
   "articles": [
+    {
+      "id": "f5a2e9e44257ddfa220853ce96f5ca966d3fb647693268a0becad63fcb0247a7",
+      "headline": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "description": "The Eurosystem today published a position paper setting out operational proposals to simplify the EU prudential framework , increase consistency and efficiency in the setting of capital requirements while preserving the resilience of the European banking sector. It intends to reach a holistic view of overall capital demand across the banking union.",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-21T11:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
+    },
+    {
+      "id": "db2f9ecb793ed233284fc4a8283c380c57a2402d5c335a82f811d1cffd59ce51",
+      "headline": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "description": "The updated strategy also describes practices that are shared among many national authorities for the implementation of borrower-based measures for housing loans, such as limits linked to borrowers’ income or the value of the property securing a loan. While these measures only fall under the mandate of national authorities, they interact closely with capital-based measures falling under the ECB’s macroprudential mandate and are therefore relevant to the ECB’s comprehensive…",
+      "source": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-21T11:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+    },
     {
       "id": "d3cd2dc24e8bd999774e374af26d5b285713e4585db17f6c3a616644997344af",
       "headline": "Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
