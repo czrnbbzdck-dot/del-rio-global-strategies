@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-22T03:05:09Z",
+  "updatedAt": "2026-12-22T17:25:43Z",
   "featuredIds": [
-    "db2f9ecb793ed233284fc4a8283c380c57a2402d5c335a82f811d1cffd59ce51",
-    "012ea5a2b0dfe2055ac53cfa061c80868b7a40f7fdf55f489e1863d9891062c9",
-    "a33c7837411b40cd45722a52d1a3ffc97e640a21c505eb5c443f0a4d9d143c24"
+    "4042515286abfb1ef4f31e5b6bb56edafa5560fe4ae239e017a5f50c63755d10",
+    "2a384fe224d2e4b66cc7dfc0482ca15eca7c4dd6bb763626933c6f5f109342e9",
+    "1a33a8a5aa4fb0efbcc899df090d98c0fc57a19e8ba0e1620f215fbebf73c6ac"
   ],
   "lastRun": {
-    "startedAt": "2026-12-22T03:05:07Z",
-    "completedAt": "2026-12-22T03:05:09Z",
+    "startedAt": "2026-12-22T17:25:42Z",
+    "completedAt": "2026-12-22T17:25:43Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -18,22 +18,214 @@
       {
         "source": "ecb",
         "status": "success",
-        "items": 2
+        "items": 0
       },
       {
         "source": "european-commission",
         "status": "success",
-        "items": 0
+        "items": 1
       },
       {
         "source": "federal-register",
         "status": "success",
-        "items": 8
+        "items": 15
       }
     ],
-    "freshArticles": 10
+    "freshArticles": 16
   },
   "articles": [
+    {
+      "id": "4042515286abfb1ef4f31e5b6bb56edafa5560fe4ae239e017a5f50c63755d10",
+      "headline": "Updates to Regulatory Thresholds",
+      "description": "The Board of Governors of the Federal Reserve System (Board) is seeking comment on a proposed rule that would update certain non- statutory, fixed-dollar thresholds in its regulations for depository institutions and depository institution holding companies to account for past inflation and real economic growth, and provide for adjustments going forward. The Board also is proposing to raise certain thresholds to a specific dollar amount to align with related regulatory…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25986/updates-to-regulatory-thresholds"
+    },
+    {
+      "id": "13411c52465431d2cdf561f03be78be9b6b27703e61f0b3a1755ba54bf6df953",
+      "headline": "Truth in Lending Act (Regulation Z) Adjustment to Asset-Size Exemption Threshold",
+      "description": "The Consumer Financial Protection Bureau (Bureau) is amending the official commentary to its Regulation Z in order to make annual adjustments to the asset-size thresholds exempting certain creditors from the requirement to establish an escrow account for a higher-priced mortgage loan (HPML). The exemption threshold for creditors and their affiliates that regularly extended covered transactions secured by first liens is adjusted to $2.882 billion and the exemption threshold…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26045/truth-in-lending-act-regulation-z-adjustment-to-asset-size-exemption-threshold"
+    },
+    {
+      "id": "eaf0e86f8dac302065f3ca39b8958365e47f6a1a092f106b8ccdfde02da6dc9b",
+      "headline": "Revised Updated Minimum Performance Standards for Commercialization for Firms That Receive Funding Through the Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) Programs",
+      "description": "The U.S. Small Business Administration (SBA) approves an updated system and minimum performance standard for commercialization established by the agencies that participate in the Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) programs. This commercialization benchmark establishes a minimum share of annual revenue that a Small Business Concern (SBC) must derive from sources other than SBIR or STTR program funding in order to remain…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26068/revised-updated-minimum-performance-standards-for-commercialization-for-firms-that-receive-funding"
+    },
+    {
+      "id": "0f49da3096a9362b2108595cc9c256224d0a1c1c703b105d157736f8bb9a8400",
+      "headline": "Rescinding Regulations Related to Nondiscrimination on the Basis of Sex in Education Programs or Activities Receiving Federal Financial Assistance",
+      "description": "The U.S. Department of Energy (DOE) is further extending the effective date of the direct final rule \"Rescinding Regulations Related to Nondiscrimination on the Basis of Sex in Education Programs or Activities Receiving Federal Financial Assistance,\" published on May 16, 2025.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26016/rescinding-regulations-related-to-nondiscrimination-on-the-basis-of-sex-in-education-programs-or"
+    },
+    {
+      "id": "531a44adecfc699c66d682101f1a91defd840355d0502e881a8933a5e4f7a731",
+      "headline": "Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
+      "description": "The U.S. Department of Energy (DOE) is further extending the effective date of the direct final rule \"Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance,\" published on May 16, 2025.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and"
+    },
+    {
+      "id": "f81a00b8958772884174d82ad50cafd0cc4493f9d7a9110ba1934f29eba0802c",
+      "headline": "Rail Seat Deterioration Inspection Requirements",
+      "description": "FRA proposes to amend its Track Safety Standards to provide railroads with greater flexibility in inspecting concrete crossties for rail seat deterioration (RSD). The proposed changes focus on the incorporation of a longstanding waiver for RSD inspection requirements. The amendments are consistent with the mandates of the Infrastructure Investment and Jobs Act (IIJA), which require FRA to review and analyze certain longstanding waivers to determine whether incorporating the…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26021/rail-seat-deterioration-inspection-requirements"
+    },
+    {
+      "id": "2a384fe224d2e4b66cc7dfc0482ca15eca7c4dd6bb763626933c6f5f109342e9",
+      "headline": "North American Free Trade Agreement (NAFTA), Article 1904; Binational Panel Review: Notice of Completion of Panel Review",
+      "description": "In accordance with Rules 78 and 80 of the NAFTA Rules of Procedure for Article 1904 Binational Panel Reviews, the Certain Softwood Lumber Products from Canada: Final Affirmative Less Than Fair Value Determination (Secretariat File Number: USA-CDA-2017-1904-03) Panel Review has completed and the panelists are discharged from their duties effective December 18, 2026.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26063/north-american-free-trade-agreement-nafta-article-1904-binational-panel-review-notice-of-completion"
+    },
+    {
+      "id": "9237b11a04bbf394bfc6ac3dd246ffbea5b891ab18ac4cd0e444abebf19bab66",
+      "headline": "Informative Bayesian Methods in Pediatric Clinical Trials; Draft Guidance for Industry; Availability",
+      "description": "The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Informative Bayesian Methods in Pediatric Clinical Trials.\" The draft guidance provides FDA's recommendations on use of informative Bayesian methods in pediatric drug development when pediatric extrapolation is appropriate. This draft guidance provides recommendations and considerations to aid drug developers and regulators in applying pediatric…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "Global",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26036/informative-bayesian-methods-in-pediatric-clinical-trials-draft-guidance-for-industry-availability"
+    },
+    {
+      "id": "c126c27b272fcf2b1ed20b380b0f5cd0130106cbf9348bde28ee32d8ce04a99c",
+      "headline": "Home Mortgage Disclosure (Regulation C) Adjustment to Asset-Size Exemption Threshold",
+      "description": "The Consumer Financial Protection Bureau (Bureau) is amending official commentary interpreting requirements of the Bureau's Regulation C to reflect the asset-size exemption threshold for banks, savings associations, and credit unions based on the annual percentage change in the average of the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the 3.5 average percent increase in the CPI-W for the 12-month period ending November 2026, the…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26085/home-mortgage-disclosure-regulation-c-adjustment-to-asset-size-exemption-threshold"
+    },
+    {
+      "id": "67a03626f422015b8b7155318fb91a1cf0bdfb28fab62d2bff3fbd68175c6253",
+      "headline": "Fisheries of the Exclusive Economic Zone Off Alaska; Inseason Adjustment to the 2027 Gulf of Alaska Pollock and Pacific Cod Total Allowable Catch Amounts",
+      "description": "NMFS is adjusting the 2027 total allowable catch (TAC) amounts for the Gulf of Alaska (GOA) pollock and Pacific cod fisheries. This action is necessary because NMFS has determined these TACs are incorrectly specified, as they are not informed by the most recent pollock and Pacific cod stock assessment, and that adjustments to TACs are necessary to prevent harvest of incorrectly specified TACs. This action will ensure the GOA pollock and Pacific cod TACs are based on the…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26046/fisheries-of-the-exclusive-economic-zone-off-alaska-inseason-adjustment-to-the-2027-gulf-of-alaska"
+    },
+    {
+      "id": "889821ded7c3c5b700ea56e4e3d45108ae568569415af23f133a8a8635f2ed5f",
+      "headline": "Fisheries of the Exclusive Economic Zone Off Alaska; Inseason Adjustment to the 2027 Bering Sea and Aleutian Islands Pollock, Atka Mackerel, and Pacific Cod Total Allowable Catch Amounts",
+      "description": "NMFS is adjusting the 2027 total allowable catch (TAC) amounts for the Bering Sea (BS) pollock, Bering Sea and Aleutian Islands (BSAI) Atka mackerel, and BS Pacific cod fisheries. This action is necessary because NMFS has determined these TACs are incorrectly specified, as they are not informed by the most recent BS pollock, BSAI Atka mackerel, and BS Pacific cod assessments, and that adjustments to the TACs are necessary to prevent the harvest of incorrectly specified…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26058/fisheries-of-the-exclusive-economic-zone-off-alaska-inseason-adjustment-to-the-2027-bering-sea-and"
+    },
+    {
+      "id": "c81db0d3916d9cd36de204c636ce84a27c4018e7059490ac5211f3a282c6a5e7",
+      "headline": "Amendments to Signal and Train Control Rules To Codify Longstanding Waivers",
+      "description": "FRA proposes to amend its signal and train control rules. The proposed changes focus on the incorporation of longstanding waivers for audible indicators on cab signal systems and the scheduling of periodic tests. The amendments are consistent with the mandates of the Infrastructure Investment and Jobs Act (IIJA), which require FRA to review and to analyze certain longstanding waivers to determine whether incorporating the waivers into FRA's regulations is justified, and…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26025/amendments-to-signal-and-train-control-rules-to-codify-longstanding-waivers"
+    },
+    {
+      "id": "22a174ba3afad6780d1dd4b78a28a539e4aa5c2e102f80604d88708448a78682",
+      "headline": "Air Compressors From China, Malaysia, and Vietnam; Scheduling of the Final Phase of Countervailing Duty and Antidumping Duty Investigations",
+      "description": "The Commission hereby gives notice of the scheduling of the final phase of countervailing duty and antidumping duty investigation Nos. 701-TA-794-796 and 731-TA-1790-1792 (Final) pursuant to the Tariff Act of 1930 to determine whether an industry in the United States is materially injured or threatened with material injury, or the establishment of an industry in the United States is materially retarded, by reason of imports of air compressors from China, Malaysia, and…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26060/air-compressors-from-china-malaysia-and-vietnam-scheduling-of-the-final-phase-of-countervailing-duty"
+    },
+    {
+      "id": "acb4e37d4136515d49edbe785277bf9660163c90594510ad5ebb4b8dfff34ac5",
+      "headline": "Additions and Revisions to the Entity List",
+      "description": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 47 entities to the Entity List, under the destinations of Brazil, People's Republic of China (China), France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand, and the United Arab Emirates (UAE). These entities have been determined by the U.S. Government to be acting contrary to the national security or foreign policy interests…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list"
+    },
+    {
+      "id": "ac86bb0121b8b5e22d3ce44da5927d8e720ed2e70ddd27c3e6a5416949ba8b91",
+      "headline": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Extension of Comment Period",
+      "description": "The Food and Drug Administration (FDA or we) is extending the comment period for a draft guidance for industry titled \"Action Levels for Cadmium in Processed Food Intended for Babies and Young Children,\" which appeared in the Federal Register of October 23, 2026. The draft guidance, when finalized, would establish action levels for cadmium in certain processed foods intended for babies and young children less than two years old. We are taking this action in response to…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26034/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance"
+    },
+    {
+      "id": "1a33a8a5aa4fb0efbcc899df090d98c0fc57a19e8ba0e1620f215fbebf73c6ac",
+      "headline": "Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan*",
+      "description": "European Commission Press release Brussels, 22 Dec 2026 Today, the European Commission disbursed nearly €10 billion to Ukraine under the Ukraine Support Loan (UASL).",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-21T23:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2898"
+    },
     {
       "id": "f5a2e9e44257ddfa220853ce96f5ca966d3fb647693268a0becad63fcb0247a7",
       "headline": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
