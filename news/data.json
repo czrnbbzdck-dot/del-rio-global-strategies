@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-23T01:58:56Z",
+  "updatedAt": "2026-12-23T17:04:37Z",
   "featuredIds": [
-    "13411c52465431d2cdf561f03be78be9b6b27703e61f0b3a1755ba54bf6df953",
-    "9237b11a04bbf394bfc6ac3dd246ffbea5b891ab18ac4cd0e444abebf19bab66",
-    "eaf0e86f8dac302065f3ca39b8958365e47f6a1a092f106b8ccdfde02da6dc9b"
+    "0a11a822f06787a606c0997aad9602b0520aa46a7a7375878973a6f379d37c6e",
+    "9db578acf57431f490557cb10d381e2fee5dc6970f83b4d1e5a7fdca3c5c1156",
+    "642deecb2050f049a71708f58d08490c5c4d608886ba0aa831f50b3fa041608b"
   ],
   "lastRun": {
-    "startedAt": "2026-12-23T01:58:55Z",
-    "completedAt": "2026-12-23T01:58:56Z",
+    "startedAt": "2026-12-23T17:04:35Z",
+    "completedAt": "2026-12-23T17:04:37Z",
     "successfulSources": 4,
     "sourceResults": [
       {
         "source": "bea",
         "status": "success",
-        "items": 0
+        "items": 2
       },
       {
         "source": "ecb",
@@ -28,12 +28,180 @@
       {
         "source": "federal-register",
         "status": "success",
-        "items": 15
+        "items": 12
       }
     ],
-    "freshArticles": 15
+    "freshArticles": 14
   },
   "articles": [
+    {
+      "id": "0a11a822f06787a606c0997aad9602b0520aa46a7a7375878973a6f379d37c6e",
+      "headline": "Personal Income and Outlays, November 2026",
+      "description": "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less personal current taxes-increased $85.6 billion (0.3 percent), and personal consumption expenditures (PCE) increased $89.2 billion (0.4 percent). Personal outlays-the sum of PCE, personal interest payments, and personal current transfer payments-increased…",
+      "source": "U.S. Bureau of Economic Analysis",
+      "sourceUrl": "https://www.bea.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-23T13:30:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+      "id": "642deecb2050f049a71708f58d08490c5c4d608886ba0aa831f50b3fa041608b",
+      "headline": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+      "description": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the third estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer spending, and government spending that were partly offset by a decrease in exports.…",
+      "source": "U.S. Bureau of Economic Analysis",
+      "sourceUrl": "https://www.bea.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-23T13:30:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    },
+    {
+      "id": "9db578acf57431f490557cb10d381e2fee5dc6970f83b4d1e5a7fdca3c5c1156",
+      "headline": "Whistleblower Incentives and Protections",
+      "description": "FinCEN is issuing this final rule to establish a whistleblower program that offers incentives and protections to encourage individuals who have information about potential violations of the Bank Secrecy Act, International Emergency Economic Powers Act, Trading With the Enemy Act of 1917, and Foreign Narcotics Kingpin Designation Act to voluntarily report such information in support of the U.S. government's efforts to safeguard the financial system from illicit use, promote…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections"
+    },
+    {
+      "id": "cc56c73a46508349907d17bd8db19e47fc82eb22a7a838806102ceadf7239e72",
+      "headline": "Victory Apollo Private Markets Fund and Victory Capital Management Inc.",
+      "description": "Notice of an application under section 6(c) of the Investment Company Act of 1940 (the \"Act\") for an exemption from sections 18(a)(2), 18(c) and 18(i) of the Act, under sections 6(c) and 23(c) of the Act for an exemption from rule 23c-3 under the Act, and for an order pursuant to section 17(d) of the Act and rule 17d-1 under the Act. Summary of Application: Applicants request an order to permit certain registered closed-end investment companies to issue multiple classes of…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26203/victory-apollo-private-markets-fund-and-victory-capital-management-inc"
+    },
+    {
+      "id": "89254d8549eea1c8a455c095c07f606c56a6c65d0ce77a6a2a9012c15c466722",
+      "headline": "The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS",
+      "description": "The Securities and Exchange Commission (\"Commission\" or \"SEC\") is adopting amendments to Regulation NMS (\"Regulation NMS\") under the Securities Exchange Act of 1934 (\"Exchange Act\") to rescind the trade-through rule for NMS stocks, the provision regarding locking and crossing quotations for NMS stocks, and certain defined terms. The Commission is also adopting amendments to the definitions of \"national best bid and national best offer\" and \"order size benchmark\" as well as…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms"
+    },
+    {
+      "id": "5a7690ba0fd1a4f756065997673742418b6a44506a09362a357ea0d6f96bd6f6",
+      "headline": "Submission for Office of Management and Budget Review; Annual Model Plan by the Low Income Home Energy Assistance Program",
+      "description": "The Office of Community Services (OCS), Administration for Children and Families (ACF), Department of Health and Human Services, is requesting approval from the Office of Management and Budget (OMB) for revisions to the Low Income Home Energy Assistance Program (LIHEAP) Model Plan Application (OMB #: 0970-0075, expiration February 28, 2027). This notice outlines proposed revisions to the Model Plan Application for Federal Fiscal Year 2028.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26224/submission-for-office-of-management-and-budget-review-annual-model-plan-by-the-low-income-home"
+    },
+    {
+      "id": "f84b1652bea3c37d04bcd1fbcc9ec1d8ec15b69294f5cd85c96ce4d07ae759fc",
+      "headline": "Risk Management and Financial Assurance for OCS Lease and Grant Obligations",
+      "description": "The Department of the Interior (the Department or DOI), acting through the Bureau of Ocean Energy Management (BOEM), is amending its existing risk management and financial assurance regulations. DOI has reunified the Bureau of Ocean Energy Management and the Bureau of Safety and Environmental Enforcement into the Marine Minerals Administration. The major amendments in this rule include: revising the credit rating threshold for determining whether oil, gas, and sulfur…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26136/risk-management-and-financial-assurance-for-ocs-lease-and-grant-obligations"
+    },
+    {
+      "id": "53591d6785208484412c0b928732e6f4d30d3412ed936519d85e001eb068ced6",
+      "headline": "Proposed Exemption for Relationship Banking and Brokerage",
+      "description": "This document gives notice of a proposed prohibited transaction class exemption. The exemption would allow an individual (and certain family members) to receive benefits from a bank or broker- dealer through a program that takes into account the individual's IRA or similar account to determine the amount or type of such benefits. These transactions otherwise would violate the prohibited transaction restrictions of ERISA and/or the Code, absent an exemption. Three financial…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26192/proposed-exemption-for-relationship-banking-and-brokerage"
+    },
+    {
+      "id": "6744330bcfd0e4add80770e25745cdb73676fc1ee94326be5e2315efe483deb6",
+      "headline": "Premium Tax Credit; Correction",
+      "description": "This document corrects a notice of proposed rulemaking (REG- 101576-26) published in the Federal Register on October 15, 2026, modifying regulations applicable to the premium tax credit (PTC) in order to reflect statutory changes.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26176/premium-tax-credit-correction"
+    },
+    {
+      "id": "abb598588e6f15e883091e6b2ca6ae678a4a54377236913b74a150e8dbfb8d33",
+      "headline": "Passenger Equipment Safety Standards; Standards for High-Speed Trainsets",
+      "description": "This final rule completes the establishment of safety standards for Tier III (high-speed) passenger equipment and modernizes and updates safety requirements generally applicable to all passenger equipment. The rule implements safety requirements mandated by the Infrastructure Investment and Jobs Act (IIJA), including regulations that are necessary for the implementation of high-speed rail service in the United States.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26135/passenger-equipment-safety-standards-standards-for-high-speed-trainsets"
+    },
+    {
+      "id": "bc7c1111d348864c5c3453c8829c5d699e22bfd327ba68ad9abb07c442263f73",
+      "headline": "Fortress Multi-Asset Credit Fund and FMAC Management LLC",
+      "description": "Notice of an application under section 6(c) of the Investment Company Act of 1940 (the \"Act\") for an exemption from sections 18(a)(2), 18(c) and 18(i) of the Act, under sections 6(c) and 23(c) of the Act for an exemption from rule 23c-3 under the Act, and for an order pursuant to section 17(d) of the Act and rule 17d-1 under the Act. Summary of Application: Applicants request an order to permit certain registered closed-end investment companies to issue multiple classes of…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26204/fortress-multi-asset-credit-fund-and-fmac-management-llc"
+    },
+    {
+      "id": "3ae7b36556f5daecaee5139352e54b6ab437494198388d27b37fe7939010d5a2",
+      "headline": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Ocean Perch in the Bering Sea Subarea of the Bering Sea and Aleutian Islands Management Area",
+      "description": "NMFS is prohibiting directed fishing for Pacific ocean perch in the Bering Sea subarea of the Bering Sea and Aleutian Islands management area (BSAI). This action is necessary to prevent exceeding the 2026 Pacific ocean perch total allowable catch (TAC) in the Bering Sea subarea of the BSAI.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26217/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-ocean-perch-in-the-bering-sea-subarea-of"
+    },
+    {
+      "id": "05eabf78de01420983c2e1ea5aa8fc93c09098da5e98e7eb0b2d8c502f366bf2",
+      "headline": "Arrow Investments Trust, et al.",
+      "description": "Notice of an application under section 6(c) of the Investment Company Act of 1940 (\"Act\") for an exemption from sections 2(a)(32), 5(a)(1), 18(f)(1), 18(i), 22(d) and 22(e) of the Act and rule 22c-1 under the Act and under sections 6(c) and 17(b) of the Act for an exemption from sections 17(a)(1) and 17(a)(2) of the Act. Summary of Application: Applicants request an order (\"Order\") that would permit a registered open-end management investment company to offer one class of…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26202/arrow-investments-trust-et-al"
+    },
+    {
+      "id": "8aa869b784674f15cd8c5055dd57c0c8412ce794111229cc527f2e71fe984e59",
+      "headline": "Air Quality State Implementation Plan Approval; Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide National Ambient Air Quality Standard",
+      "description": "Pursuant to the Federal Clean Air Act (CAA or the Act), the U.S. Environmental Protection Agency (EPA or \"the Agency\") is proposing to approve the portion of the State Implementation Plan (SIP) submittal from the State of Arizona demonstrating that the State satisfies the interstate transport requirements of CAA section 110(a)(2)(D)(i)(I), also known as the \"good neighbor\" provision, for the 2010 1-hour sulfur dioxide (SO 2 ) primary National Ambient Air Quality Standard…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26221/air-quality-state-implementation-plan-approval-arizona-infrastructure-requirements-for-the-2010"
+    },
     {
       "id": "4042515286abfb1ef4f31e5b6bb56edafa5560fe4ae239e017a5f50c63755d10",
       "headline": "Updates to Regulatory Thresholds",
