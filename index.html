@@ -35,6 +35,32 @@
       ]
     }
   </script>
+<style>
+/* Homepage services: compact editorial lists and accessible disclosures, no cards. */
+#services{padding-bottom:14px}
+#briefs,#competitor-research,#website-evaluation,#consulting{padding-top:38px;padding-bottom:34px}
+.service-list{display:block;max-width:100%;border-top:1px solid var(--rule);margin-top:12px}
+.service-offer{border:0;border-bottom:1px solid var(--rule);margin:0;background:transparent;box-shadow:none;min-width:0}
+.service-offer summary{display:flex;align-items:center;gap:20px;padding:17px 0;cursor:pointer;list-style:none;min-height:48px}
+.service-offer summary::-webkit-details-marker{display:none}
+.service-offer summary::marker{content:""}
+.service-offer summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.service-offer-label{flex:1;min-width:0;display:grid;gap:3px}
+.service-offer-title{font-family:Georgia,serif;font-weight:400;color:var(--navy);font-size:clamp(19px,2.1vw,25px);line-height:1.2}
+.service-offer-kicker{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.service-offer .brief-price{font-size:clamp(20px,2vw,24px);flex:none;line-height:1.2}
+.service-offer-plus{font-size:24px;font-weight:400;color:var(--gold);width:22px;text-align:center;flex:none}
+.service-offer[open] .service-offer-plus{transform:rotate(45deg)}
+.service-offer-content{padding:5px 0 24px;max-width:800px}
+.service-offer-content .brief-features{font-size:14px}
+.service-offer-content .brief-summary,.service-offer-content .evaluation-description{font-size:14px}
+#consulting .focus-grid,#consulting .service-focus-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;border-top:1px solid var(--rule)}
+#consulting .service-focus-line{display:grid;grid-template-columns:30px 1fr;gap:4px 10px;padding:15px 0;background:transparent;border:0;border-bottom:1px solid var(--rule)}
+#consulting .service-focus-line>span{grid-row:1/3;font-size:13px;color:var(--gold)}
+#consulting .service-focus-line h4{font-size:18px;line-height:1.25;margin:0;color:var(--navy);font-family:Georgia,serif;font-weight:400}
+#consulting .service-focus-line p{font-size:13px;margin:0;color:var(--muted);line-height:1.5}
+@media(max-width:650px){#briefs,#competitor-research,#website-evaluation,#consulting{padding-top:25px;padding-bottom:24px}.service-offer summary{gap:9px;padding:15px 0}.service-offer-title{font-size:17px}.service-offer .brief-price{font-size:18px}.service-offer-plus{font-size:20px;width:17px}#consulting .focus-grid,#consulting .service-focus-list{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -142,12 +168,9 @@
           <p class="section-intro">Commission a focused, source-linked PDF prepared around your research question and agreed scope.</p>
         </header>
 
-        <div class="brief-grid">
-          <article class="brief-card brief-essential">
-            <div class="brief-card-heading">
-              <div><p class="section-kicker">A focused inquiry</p><h3>Essential Research Brief</h3></div>
-              <p class="brief-price">$75 <span>USD</span></p>
-            </div>
+        <div class="service-list">
+          <details class="service-offer"><summary><span class="service-offer-label"><span class="service-offer-title">Essential Research Brief</span><span class="service-offer-kicker">A focused inquiry</span></span><span class="brief-price">$75 <span>USD</span></span><span class="service-offer-plus" aria-hidden="true">+</span></summary><div class="service-offer-content">
+            
             <p class="brief-summary">A clear, concise response to one focused research question.</p>
             <ul class="brief-features">
               <li>One focused research question</li>
@@ -158,13 +181,10 @@
             </ul>
             <p class="delivery-note"><strong>Delivery:</strong> 3–5 business days after scope confirmation, payment and receipt of all required information.</p>
             <a class="button button-gold brief-order" href="https://payhip.com/b/uPwYZ" target="_blank" rel="noopener noreferrer">Order Essential Brief</a>
-          </article>
+          </div></details>
 
-          <article class="brief-card brief-expanded">
-            <div class="brief-card-heading">
-              <div><p class="section-kicker">A wider examination</p><h3>Expanded Research Brief</h3></div>
-              <p class="brief-price">$150 <span>USD</span></p>
-            </div>
+          <details class="service-offer"><summary><span class="service-offer-label"><span class="service-offer-title">Expanded Research Brief</span><span class="service-offer-kicker">A wider examination</span></span><span class="brief-price">$150 <span>USD</span></span><span class="service-offer-plus" aria-hidden="true">+</span></summary><div class="service-offer-content">
+            
             <p class="brief-summary">A deeper look at related questions within one agreed topic.</p>
             <ul class="brief-features">
               <li>Up to three related questions within one agreed topic</li>
@@ -175,7 +195,7 @@
             </ul>
             <p class="delivery-note"><strong>Delivery:</strong> 5–7 business days after scope confirmation, payment and receipt of all required information.</p>
             <a class="button button-gold brief-order" href="https://payhip.com/b/k3wly" target="_blank" rel="noopener noreferrer">Order Expanded Brief</a>
-          </article>
+          </div></details>
         </div>
 
         <div class="brief-process">
@@ -202,12 +222,9 @@
           <p class="section-intro">Understand your competitive landscape through research into public pricing, services, brand positioning, and market presence. Del Rio Global Strategies turns publicly available information into clear comparisons and practical insights, helping you assess differences, identify potential opportunities, and make informed business decisions.</p>
         </header>
 
-        <div class="brief-grid">
-          <article class="brief-card brief-essential">
-            <div class="brief-card-heading">
-              <div><p class="section-kicker">Package details</p></div>
-              <p class="brief-price">$150 <span>USD</span></p>
-            </div>
+        <div class="service-list">
+          <details class="service-offer"><summary><span class="service-offer-label"><span class="service-offer-title">Competitor research</span><span class="service-offer-kicker">Package details</span></span><span class="brief-price">$150 <span>USD</span></span><span class="service-offer-plus" aria-hidden="true">+</span></summary><div class="service-offer-content">
+            
             <ul class="brief-features">
               <li>Up to 3 competitors</li>
               <li>One industry and geographic market</li>
@@ -216,12 +233,9 @@
               <li>One round of minor revisions within the agreed scope</li>
             </ul>
             <a class="competitor-link" href="https://payhip.com/b/kKWS9" target="_blank" rel="noopener noreferrer">View package</a>
-          </article>
-          <article class="brief-card brief-essential">
-            <div class="brief-card-heading">
-              <div><p class="section-kicker">Package details</p></div>
-              <p class="brief-price">From $300 <span>USD</span></p>
-            </div>
+          </div></details>
+          <details class="service-offer"><summary><span class="service-offer-label"><span class="service-offer-title">Expanded competitor research</span><span class="service-offer-kicker">Package details</span></span><span class="brief-price">From $300 <span>USD</span></span><span class="service-offer-plus" aria-hidden="true">+</span></summary><div class="service-offer-content">
+            
             <p class="brief-summary">A deeper comparison of up to five competitors’ public pricing, services, positioning, promotions, sales channels, and online presence. Includes analysis of your business’s positioning, competitive differences, and potential opportunities.</p>
             <ul class="brief-features">
               <li>Up to 5 competitors</li>
@@ -233,7 +247,7 @@
               <li>Final pricing depends on the agreed scope; additional charges require client approval</li>
             </ul>
             <a class="competitor-link" href="https://payhip.com/b/xVJtj" target="_blank" rel="noopener noreferrer">View package</a>
-          </article>
+          </div></details>
         </div>
       </div>
     </section>
@@ -245,15 +259,9 @@
           <h2 id="evaluation-title">A clearer view of your website experience.</h2>
         </header>
 
-        <div class="evaluation-grid">
-          <article class="brief-card brief-essential evaluation-card">
-            <div class="brief-card-heading">
-              <div>
-                <p class="section-kicker">Independent website review</p>
-                <h3>Website Evaluation</h3>
-              </div>
-              <p class="brief-price">$200 <span>USD</span></p>
-            </div>
+        <div class="service-list">
+          <details class="service-offer"><summary><span class="service-offer-label"><span class="service-offer-title">Website Evaluation</span><span class="service-offer-kicker">Independent website review</span></span><span class="brief-price">$200 <span>USD</span></span><span class="service-offer-plus" aria-hidden="true">+</span></summary><div class="service-offer-content">
+            
             <p class="brief-summary">One website · Up to 10-page PDF report</p>
             <p class="evaluation-description">An independent assessment of your website’s design, messaging, navigation, mobile usability, accessibility opportunities, and visitor experience.</p>
             <p class="evaluation-description">Identify strengths, usability barriers, and practical opportunities to improve your website’s clarity, functionality, and overall effectiveness.</p>
@@ -273,15 +281,9 @@
               <p>5–7 business days following receipt of required information and confirmation of the evaluation scope.</p>
             </div>
             <a class="button button-gold brief-order" href="https://payhip.com/b/CWGIq" target="_blank" rel="noopener noreferrer">Request a website evaluation</a>
-          </article>
-          <article class="brief-card brief-essential evaluation-card evaluation-premium">
-            <div class="brief-card-heading">
-              <div>
-                <p class="section-kicker">Premium competitive intelligence</p>
-                <h3>Website Competitive Intelligence &amp; Strategic Positioning Report</h3>
-              </div>
-              <p class="brief-price">$400 <span>USD</span></p>
-            </div>
+          </div></details>
+          <details class="service-offer"><summary><span class="service-offer-label"><span class="service-offer-title">Website Competitive Intelligence &amp; Strategic Positioning Report</span><span class="service-offer-kicker">Premium competitive intelligence</span></span><span class="brief-price">$400 <span>USD</span></span><span class="service-offer-plus" aria-hidden="true">+</span></summary><div class="service-offer-content">
+            
             <p class="brief-summary">Four websites · 20–25 page PDF report</p>
             <p class="evaluation-description">A comprehensive independent competitive intelligence assessment examining your organization’s website alongside three relevant competitors.</p>
             <p class="evaluation-description">This premium research service evaluates digital market positioning, brand communication, customer experience, digital credibility, and competitive differentiation to identify strategic business opportunities.</p>
@@ -309,7 +311,7 @@
               <p>The final deliverable is a professionally designed 20–25 page PDF report delivered electronically.</p>
             </div>
             <a class="button button-gold brief-order" href="https://payhip.com/b/67AZQ" target="_blank" rel="noopener noreferrer">Request a competitive intelligence report</a>
-          </article>
+          </div></details>
         </div>
       </div>
     </section>
@@ -326,16 +328,16 @@
           <h3>Areas of focus</h3>
           <p>Engagements are selective, with scope, deliverables, timing and fees agreed separately.</p>
         </div>
-        <div class="focus-grid">
-          <article class="focus-card"><span>01</span><h4>Economic Development</h4><p>Economic strategy, regional development, market analysis and long-term growth frameworks.</p></article>
-          <article class="focus-card"><span>02</span><h4>Infrastructure &amp; Resilience</h4><p>Infrastructure, resilience, critical systems and development.</p></article>
-          <article class="focus-card"><span>03</span><h4>Energy &amp; Sustainability</h4><p>Energy systems, sustainability, resilience, transition and regional energy strategy.</p></article>
-          <article class="focus-card"><span>04</span><h4>Digital Transformation &amp; Technology</h4><p>Technology, digital systems, emerging technologies and strategic transformation.</p></article>
-          <article class="focus-card"><span>05</span><h4>Investment &amp; Cross-Border Strategy</h4><p>Investment perspectives, international markets and cross-border opportunities.</p></article>
-          <article class="focus-card"><span>06</span><h4>Strategic Communications</h4><p>Research-driven communications, public information, strategic narratives and stakeholder engagement.</p></article>
-          <article class="focus-card"><span>07</span><h4>Regional Foresight</h4><p>Perspectives on regional change, emerging challenges and long-term development.</p></article>
-          <article class="focus-card"><span>08</span><h4>Governance &amp; Institutional Strategy</h4><p>Governance frameworks, organizational decision-making, public-sector considerations and institutional development.</p></article>
-          <article class="focus-card"><span>09</span><h4>Risk, Security &amp; Continuity</h4><p>Strategic risk assessment, resilience, continuity planning and operational stability.</p></article>
+        <div class="service-focus-list">
+          <article class="service-focus-line"><span>01</span><h4>Economic Development</h4><p>Economic strategy, regional development, market analysis and long-term growth frameworks.</p></article>
+          <article class="service-focus-line"><span>02</span><h4>Infrastructure &amp; Resilience</h4><p>Infrastructure, resilience, critical systems and development.</p></article>
+          <article class="service-focus-line"><span>03</span><h4>Energy &amp; Sustainability</h4><p>Energy systems, sustainability, resilience, transition and regional energy strategy.</p></article>
+          <article class="service-focus-line"><span>04</span><h4>Digital Transformation &amp; Technology</h4><p>Technology, digital systems, emerging technologies and strategic transformation.</p></article>
+          <article class="service-focus-line"><span>05</span><h4>Investment &amp; Cross-Border Strategy</h4><p>Investment perspectives, international markets and cross-border opportunities.</p></article>
+          <article class="service-focus-line"><span>06</span><h4>Strategic Communications</h4><p>Research-driven communications, public information, strategic narratives and stakeholder engagement.</p></article>
+          <article class="service-focus-line"><span>07</span><h4>Regional Foresight</h4><p>Perspectives on regional change, emerging challenges and long-term development.</p></article>
+          <article class="service-focus-line"><span>08</span><h4>Governance &amp; Institutional Strategy</h4><p>Governance frameworks, organizational decision-making, public-sector considerations and institutional development.</p></article>
+          <article class="service-focus-line"><span>09</span><h4>Risk, Security &amp; Continuity</h4><p>Strategic risk assessment, resilience, continuity planning and operational stability.</p></article>
         </div>
 
         <div class="consulting-approach">

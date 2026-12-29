@@ -14,19 +14,11 @@
   <title>The Architect’s Command Center | Del Rio Global Strategies</title>
   <link rel="stylesheet" href="/styles.css?v=20261104-news">
   <style>
-    .cc-intro{background:var(--navy);color:var(--white);border-bottom:1px solid rgba(215,189,133,.4)}
-    .cc-intro-inner{width:min(var(--content-width),calc(100% - 64px));margin-inline:auto;display:flex;justify-content:space-between;align-items:center;gap:28px;padding:24px 0}
-    .cc-intro .cc-kicker{font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:var(--gold-light);margin:0 0 5px;font-weight:650}
-    .cc-intro h1{font-family:Georgia,serif;font-size:clamp(27px,4vw,40px);line-height:1.12;letter-spacing:-.035em;margin:0}
-    .cc-intro p.cc-description{max-width:680px;font-size:14px;color:#e4e7e9;margin:9px 0 0;line-height:1.55}
-    .cc-open{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;gap:8px;min-height:44px;padding:10px 15px;border:1px solid var(--gold-light);border-radius:5px;color:white;text-decoration:none;font-size:13px;font-weight:650}
-    .cc-open:focus-visible{outline:3px solid var(--gold-light);outline-offset:3px}.cc-open:hover{background:rgba(215,189,133,.14)}
-    .cc-viewport{padding:14px 0 0;background:#e7e7e1}
-    .cc-frame{display:block;width:calc(100% - 28px);height:calc(100svh - 94px);min-height:630px;border:1px solid #c5cbd0;border-radius:9px;background:#081c32;margin:0 14px;box-sizing:border-box}
-    .cc-frame-note{width:min(var(--content-width),calc(100% - 36px));margin:0 auto;padding:10px 0 14px;color:var(--muted);font-size:12px;line-height:1.5}
-    .cc-frame-note a{color:var(--navy);font-weight:650}
+    .cc-main{padding:0;margin:0;background:#081c32}
+    .cc-title-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+    .cc-frame{display:block;border:0;margin:0;width:100%;height:calc(100vh - var(--header-height));height:calc(100svh - var(--header-height));min-height:450px;background:#081c32}
     .primary-navigation a[aria-current="page"]{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
-    @media(max-width:780px){.cc-intro-inner{width:calc(100% - 36px);padding:17px 0;align-items:flex-start;flex-direction:column;gap:13px}.cc-intro h1{font-size:28px}.cc-intro p.cc-description{font-size:13px}.cc-open{min-height:44px}.cc-viewport{padding-top:0}.cc-frame{width:100%;margin:0;min-height:520px;height:calc(100svh - 82px);border-radius:0;border:0}.cc-frame-note{padding:10px 0}}
+    @media(max-width:780px){.cc-frame{min-height:400px}}
   </style>
 </head>
 <body>
@@ -49,21 +41,9 @@
       </nav>
     </div>
   </header>
-  <main id="main">
-    <section class="cc-intro" aria-labelledby="cc-title">
-      <div class="cc-intro-inner">
-        <div>
-          <p class="cc-kicker">DRGS · Live systems directory</p>
-          <h1 id="cc-title">The Architect’s Command Center</h1>
-          <p class="cc-description">Explore the independent DRGS intelligence and demonstration systems, including their public indicators, feature requests and system updates.</p>
-        </div>
-        <a class="cc-open" href="https://drgs-command-center.delrioglobalstrategy.chatgpt.site/" target="_blank" rel="noopener noreferrer">Open full screen <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-    <section class="cc-viewport" aria-label="Live Command Center">
-      <iframe class="cc-frame" title="The Architect’s Command Center — live public systems" src="https://drgs-command-center.delrioglobalstrategy.chatgpt.site/" loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-      <p class="cc-frame-note">Live content from the existing Command Center, not a copied snapshot. If the portal does not display correctly, <a href="https://drgs-command-center.delrioglobalstrategy.chatgpt.site/">open the standalone Command Center</a>. Independent public information and clearly identified demonstration systems; not government services.</p>
-    </section>
+  <main id="main" class="cc-main">
+    <h1 class="cc-title-sr">The Architect’s Command Center</h1>
+    <iframe class="cc-frame" title="The Architect’s Command Center — live public systems" src="https://drgs-command-center.delrioglobalstrategy.chatgpt.site/" loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>
   </main>
   <footer class="site-footer">
     <div class="footer-inner">
