@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T02:29:56Z",
+  "updatedAt": "2026-12-30T17:29:36Z",
   "featuredIds": [
-    "750b442ba474d859a0bd7b7e1b291fdbc1e44e4c7cd67298d13ffe32ca279708",
-    "61611548e1f19c3ce8df5b8978507cb97be78dd27949b69578bb64af215c5137",
-    "221e40aefaf748c20b3bd7957314a60bb5eb6ba409453c9f2066c9067f8b443f"
+    "a8af4144946667fd8789ff6c2b8009c541da8979277c407378055bbfc7e9c80d",
+    "33a87b9719e6bf5bddf806bfe94617194f86d73b8f81aee2d6c8c53ee7fbd8f8",
+    "36395bbd356d45d59326fd8c2a5ded862d1cb0edce292dd437b92c9487dfaede"
   ],
   "lastRun": {
-    "startedAt": "2026-12-30T02:29:55Z",
-    "completedAt": "2026-12-30T02:29:56Z",
-    "successfulSources": 3,
+    "startedAt": "2026-12-30T17:29:35Z",
+    "completedAt": "2026-12-30T17:29:36Z",
+    "successfulSources": 4,
     "sourceResults": [
       {
         "source": "bea",
@@ -27,13 +27,109 @@
       },
       {
         "source": "federal-register",
-        "status": "failed",
-        "error": "Federal Register API response has an invalid format"
+        "status": "success",
+        "items": 8
       }
     ],
-    "freshArticles": 0
+    "freshArticles": 8
   },
   "articles": [
+    {
+      "id": "a8af4144946667fd8789ff6c2b8009c541da8979277c407378055bbfc7e9c80d",
+      "headline": "Source of Gross Income From Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation",
+      "description": "This document contains proposed regulations regarding the source of gross income from the sale or exchange of certain inventory property attributable to a foreign office or fixed place of business for purposes of the foreign tax credit limitation. The proposed regulations would affect taxpayers that claim the foreign tax credit and sell or exchange certain inventory property outside the United States using a foreign office or fixed place of business.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26556/source-of-gross-income-from-sales-of-certain-inventory-property-for-purposes-of-the-foreign-tax"
+    },
+    {
+      "id": "33a87b9719e6bf5bddf806bfe94617194f86d73b8f81aee2d6c8c53ee7fbd8f8",
+      "headline": "Deregistration Under Section 8(f) of the Investment Company Act of 1940",
+      "description": "Applicant, a closed-end investment company, seeks an order declaring that it has ceased to be an investment company. The applicant has transferred its assets to BlackRock Muni Holdings California Quality Fund, Inc., and on February 9, 2026, made a final distribution to its shareholders based on net asset value. Expenses of $172,373 incurred in connection with the reorganization were paid by the applicant, the applicant's investment adviser, and the acquiring fund. Filing…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26554/deregistration-under-section-8f-of-the-investment-company-act-of-1940"
+    },
+    {
+      "id": "36395bbd356d45d59326fd8c2a5ded862d1cb0edce292dd437b92c9487dfaede",
+      "headline": "Certification of Texas Capital Counsel Mechanism",
+      "description": "Federal law makes certain procedural benefits available to States in federal habeas corpus review of capital cases, where the Attorney General certifies that the State has established a postconviction capital counsel mechanism satisfying the requirements of chapter 154 of title 28. Exercising authority delegated by the Attorney General, the Assistant Attorney General for the Office of Legal Policy certifies in this notice that Texas has such a mechanism, which was…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26545/certification-of-texas-capital-counsel-mechanism"
+    },
+    {
+      "id": "7896743d9858e1e3ea7b4918b458045188a3f9e0a8bb2c11a3d127fe6a3a1cf0",
+      "headline": "Bank Appeals Process",
+      "description": "The OCC is issuing a final rule to establish revised procedures and policies for appeals of material supervisory determinations by OCC-supervised entities. The rule will codify the OCC's processes into a regulation rather than guidance and will make structural and substantive changes to the process for consideration of appeals, including establishing an Appeals Board to decide appealed matters and shifting the Ombudsman into the role of a neutral facilitator of appeals and…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26516/bank-appeals-process"
+    },
+    {
+      "id": "317094a459bcb86d59264d4a61964d3ebf239f545840d260d4be7cebd1b8bcf8",
+      "headline": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Community Development Financial Institutions Fund Information Collection Requests",
+      "description": "The Department of the Treasury will submit the following information collection requests to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on these requests.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26558/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple"
+    },
+    {
+      "id": "1101cdda8b241d7041ac3d74e7eae4de443e24cf7fe05d09ec8d5acc665e90ef",
+      "headline": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Interagency Record of Request A, G, or NATO Dependent Employment Authorization or Change/Adjustment To/From A, G, or NATO Status",
+      "description": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26528/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection"
+    },
+    {
+      "id": "2d47afc5016b1e70ccbfca1edbd21a5bfcad29b4c10dd0168bf96af11ba22fa4",
+      "headline": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Immigrant Petition by Standalone Investor; Immigrant Petition by Regional Center Investor",
+      "description": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26527/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection"
+    },
+    {
+      "id": "3101d7eb0003afdfd3f134639a7979778a09014813532361c085a4740a3bf142",
+      "headline": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Employment Authorization for Abused Nonimmigrant Spouse",
+      "description": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26535/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection"
+    },
     {
       "id": "750b442ba474d859a0bd7b7e1b291fdbc1e44e4c7cd67298d13ffe32ca279708",
       "headline": "Recommendations To Reduce the Risk of Transfusion-Transmitted Malaria; Guidance for Industry; Availability",
