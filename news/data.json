@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T02:15:44Z",
+  "updatedAt": "2026-12-31T17:44:00Z",
   "featuredIds": [
-    "7896743d9858e1e3ea7b4918b458045188a3f9e0a8bb2c11a3d127fe6a3a1cf0",
-    "a8af4144946667fd8789ff6c2b8009c541da8979277c407378055bbfc7e9c80d",
-    "317094a459bcb86d59264d4a61964d3ebf239f545840d260d4be7cebd1b8bcf8"
+    "9cc787e0d139d11b97d3c1d69c84dcc80c1c9391048007c4d007995676b03c41",
+    "2648b29e670894c9367d9e16aab54742125d7c734b9a61469f820c36f3390e07",
+    "ccb566c1fc250b61faab04386f53b7a3e6875e192ea176334629151b54ca9484"
   ],
   "lastRun": {
-    "startedAt": "2026-12-31T02:15:41Z",
-    "completedAt": "2026-12-31T02:15:44Z",
+    "startedAt": "2026-12-31T17:43:59Z",
+    "completedAt": "2026-12-31T17:44:00Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -28,12 +28,204 @@
       {
         "source": "federal-register",
         "status": "success",
-        "items": 8
+        "items": 17
       }
     ],
-    "freshArticles": 8
+    "freshArticles": 17
   },
   "articles": [
+    {
+      "id": "9cc787e0d139d11b97d3c1d69c84dcc80c1c9391048007c4d007995676b03c41",
+      "headline": "Rio Grande LNG, LLC; Application for Blanket Authorization To Export Previously Imported Liquefied Natural Gas",
+      "description": "The Hydrocarbons and Geothermal Energy Office (HGEO) of the Department of Energy (DOE) gives notice (Notice) of receipt of an application (Application), filed on December 9, 2026, by Rio Grande LNG, LLC (RGLNG). RGLNG requests blanket authorization to export liquefied natural gas (LNG) previously imported into the United States by vessel from foreign sources in a volume equivalent to 6 billion cubic feet of natural gas on a cumulative basis over a two-year period. RGLNG…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26648/rio-grande-lng-llc-application-for-blanket-authorization-to-export-previously-imported-liquefied"
+    },
+    {
+      "id": "2648b29e670894c9367d9e16aab54742125d7c734b9a61469f820c36f3390e07",
+      "headline": "NextEra Energy, Inc.; Dominion Energy, Inc.; Virginia Electric and Power Company; Dominion Energy Nuclear Connecticut; Dominion Energy South Carolina, Inc.; Surry Power Station, Units 1 and 2; North Anna Power Station, Units 1 and 2…",
+      "description": "The U.S. Nuclear Regulatory Commission (NRC) received and is considering approval of an application filed by NextEra Energy, Inc. (NextEra Energy), Dominion Energy, Inc. (Dominion Energy), Virginia Electric and Power Company (VEPCO), Dominion Energy Nuclear Connecticut (DENC), and Dominion Energy South Carolina, Inc. (DESC) (collectively the Applicants) on July 15, 2026, as supplemented by letters dated November 19, 2026, and December 15, 2026. The application seeks NRC…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26603/nextera-energy-inc-dominion-energy-inc-virginia-electric-and-power-company-dominion-energy-nuclear"
+    },
+    {
+      "id": "ccb566c1fc250b61faab04386f53b7a3e6875e192ea176334629151b54ca9484",
+      "headline": "Limitation on Deduction for Business Interest Expense",
+      "description": "This document contains final and temporary regulations regarding the limitation on the deduction for business interest expense. The temporary regulations provide guidance regarding add-back and subtraction adjustments with regard to depreciation, amortization, and depletion that are made to determine adjusted taxable income for purposes of computing the limitation on the deduction for business interest expense. The temporary regulations affect taxpayers that are subject to…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26615/limitation-on-deduction-for-business-interest-expense"
+    },
+    {
+      "id": "c0b23b1476335d4791fa8784da95c5a19708c7563c7828964c40104ff84d04f6",
+      "headline": "Limitation on Deduction for Business Interest Expense",
+      "description": "This notice of proposed rulemaking provides proposed rules addressing the limitation on the deduction for business interest expense to reflect recent legislative changes. This document also withdraws a portion of a notice of proposed rulemaking published in the Proposed Rules section of the Federal Register on September 14, 2020. The proposed regulations would affect taxpayers with business interest expense.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26614/limitation-on-deduction-for-business-interest-expense"
+    },
+    {
+      "id": "701cef1af3ed895178a9fe593fe3b151421ca393cef9dd40b7a21d5c2eb1396b",
+      "headline": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher/Processors Using Hook-and-Line Gear in the Western Regulatory Area of the Gulf of Alaska",
+      "description": "NMFS is prohibiting directed fishing for Pacific cod by catcher/processor vessels using hook-and-line gear in the Western Regulatory Area of the Gulf of Alaska (GOA). This action is necessary to prevent exceeding the 2026 total allowable catch (TAC) of Pacific cod allocated to catcher/processor vessels using hook-and-line gear in the Western Regulatory Area of the GOA.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26659/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcherprocessors-using"
+    },
+    {
+      "id": "6dd5230bc29112d985b1b05c9bc42ef2d3841f4c1c74c26bd5015502c37362c6",
+      "headline": "Duke Energy Carolinas, LLC; Belews Creek, North Carolina Site; Notice of Availability of the Environmental Impact Statement for the Early Site Permit",
+      "description": "The U.S. Nuclear Regulatory Commission (NRC), in cooperation with the U.S. Army Corps of Engineers, Wilmington District, is issuing for public comment the draft environmental impact statement (EIS), \"Environmental Impact Statement for an Early Site Permit (ESP) at the Belews Creek Site.\" The draft EIS was prepared in response to an application submitted by Duke Energy Carolinas, LLC (DEC) for an ESP at the proposed Belews Creek site located in Stokes and Forsyth Counties…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26592/duke-energy-carolinas-llc-belews-creek-north-carolina-site-notice-of-availability-of-the"
+    },
+    {
+      "id": "e1351c4b45eeba3e30e804ded31eb6ff9c042b019249338185aa6c646a11cda1",
+      "headline": "Constellation Energy Generation LLC.; Clinton Site Early Site Permit; Early Site Permit Renewal Application",
+      "description": "On November 4, 2026, Constellation Energy Generation, LLC. (Constellation), filed an application with the U.S. Nuclear Regulatory Commission (NRC), to renew the early site permit (ESP) ESP-001 for the Clinton ESP Site for an additional 20 years beyond the period specified in the current license. The application also includes a request for an exemption from the requirement that the application for renewal must contain all information necessary to bring up to date the…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26591/constellation-energy-generation-llc-clinton-site-early-site-permit-early-site-permit-renewal"
+    },
+    {
+      "id": "db61aac65713aa55c388510a9b868e1447e724cabe6f85038266b62bc1c057b0",
+      "headline": "Community Reinvestment Act Regulations Asset-Size Thresholds",
+      "description": "Under their Community Reinvestment Act (CRA) regulations, the Board and the FDIC (collectively, the Agencies) annually adjust the asset-size thresholds used to define \"small bank\" and \"intermediate small bank.\" As required by their CRA regulations, the adjustment to the threshold amounts is based on the annual percentage change in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI- W). Applying this annual inflation adjustment methodology, the…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26657/community-reinvestment-act-regulations-asset-size-thresholds"
+    },
+    {
+      "id": "8da8482845511488634c376547a301ef32b05a1eff5d25bf6e9f23d7b18ebd68",
+      "headline": "Certain Semiconductor Devices, Products Containing Same, and Components Thereof II; Notice of Institution of Investigation",
+      "description": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 24, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Tower Semiconductor Ltd. of Migdal Haemek, Israel; Tower U.S. Holdings, Inc. of Newport Beach, California; Newport Fab, LLC d/b/a Tower Semiconductor Newport Beach of Newport Beach, California; and Tower Semiconductor San Antonio, Inc. of San Antonio, Texas. A supplement was filed on…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26608/certain-semiconductor-devices-products-containing-same-and-components-thereof-ii-notice-of"
+    },
+    {
+      "id": "afb364c0bfac6c981b3d2ef623051c4f396b3966ea83c0a906968539f816645d",
+      "headline": "Animal Drug User Fees and Fee Waivers and Reductions; Draft Guidance for Industry; Availability",
+      "description": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry (GFI) #170 titled \"Animal Drug User Fees and Fee Waivers and Reductions.\" When finalized, this draft document will revise the existing GFI #170 (dated April 2023) by updating guidance on the types of fees the FDA is authorized to collect under the Animal Drug User Fee Act of 2003 (ADUFA), as amended by the Animal Drug User Fee Amendments of 2023, and how to…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26622/animal-drug-user-fees-and-fee-waivers-and-reductions-draft-guidance-for-industry-availability"
+    },
+    {
+      "id": "a645a91308a82299d857979eba37c5a8d6157b0e6df25ae0d9312478285bbf44",
+      "headline": "Agency Information Collection Activity: Monthly Progress Report-Veteran Readiness and Employment",
+      "description": "Veterans Benefits Administration (VBA), Department of Veterans Affairs (VA), is announcing an opportunity for public comment on the proposed collection of certain information by the agency. Under the Paperwork Reduction Act (PRA) of 1995, Federal agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed revision of a currently approved collection, and allow 60 days for public comment in…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26604/agency-information-collection-activity-monthly-progress-report-veteran-readiness-and-employment"
+    },
+    {
+      "id": "62a823ea82db0a04ad890c9d7f97d55e2a8d74cca34ba91e8e6d3f1647b2129f",
+      "headline": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection; Title-Application for Permit To Export Controlled Substances, Application for Permit To…",
+      "description": "The Department of Justice (DOJ), Drug Enforcement Administration (DEA), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26639/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without"
+    },
+    {
+      "id": "c6c1cfa5dad263484b890708278a0b15293d95455b4f295abb74018958184d91",
+      "headline": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection: Import/Export Declaration for List I and List II Chemicals DEA Forms 486, 486A",
+      "description": "The Department of Justice (DOJ), Drug Enforcement Administration (DEA), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26636/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without"
+    },
+    {
+      "id": "6c283a46753655db98cbe3b50967e62dfccf28a10c6765e30c5e55d1bb23561c",
+      "headline": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection: Controlled Substances Import/Export Declaration DEA Form 236",
+      "description": "The Department of Justice (DOJ), Drug Enforcement Administration (DEA), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26634/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without"
+    },
+    {
+      "id": "a17e6b80d95e4430c5a8d7f11612dc5eb9f102eb44b3cf2f4f98975a03289dea",
+      "headline": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection: Application for Permit To Import Controlled Substances for Domestic and/or Scientific…",
+      "description": "The Department of Justice (DOJ), Drug Enforcement Administration (DEA), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26635/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without"
+    },
+    {
+      "id": "874b20411cb09dac23f78c4774a2243d1e1ae24e2241916b7fb10abbb45d8fdc",
+      "headline": "Agency Information Collection Activities; Extension of Collection; Comment Request; Procedures for the Export of Noncomplying Products",
+      "description": "As required by the Paperwork Reduction Act of 1995 (PRA), the Consumer Product Safety Commission (CPSC or Commission) requests comments on a proposed extension of approval of a collection of information relating to the procedures for the export of noncomplying products. The Office of Management and Budget (OMB) previously approved the collection of information under control number 3041-0003. OMB's most recent extension of approval will expire on March 31, 2027. The…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "United States",
+      "region": "United States",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26631/agency-information-collection-activities-extension-of-collection-comment-request-procedures-for-the"
+    },
     {
       "id": "a8af4144946667fd8789ff6c2b8009c541da8979277c407378055bbfc7e9c80d",
       "headline": "Source of Gross Income From Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation",
