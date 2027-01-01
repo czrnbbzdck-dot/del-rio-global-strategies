@@ -1,13 +1,11 @@
 {
-  "updatedAt": "2027-01-01T02:30:25Z",
+  "updatedAt": "2027-01-01T17:57:51Z",
   "featuredIds": [
-    "c0b23b1476335d4791fa8784da95c5a19708c7563c7828964c40104ff84d04f6",
-    "8da8482845511488634c376547a301ef32b05a1eff5d25bf6e9f23d7b18ebd68",
-    "701cef1af3ed895178a9fe593fe3b151421ca393cef9dd40b7a21d5c2eb1396b"
+    "38b519db8282b2012906ad6f5e38f708406667897bff2a25ed317032ab712000"
   ],
   "lastRun": {
-    "startedAt": "2027-01-01T02:30:23Z",
-    "completedAt": "2027-01-01T02:30:25Z",
+    "startedAt": "2027-01-01T17:57:50Z",
+    "completedAt": "2027-01-01T17:57:51Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -23,17 +21,53 @@
       {
         "source": "european-commission",
         "status": "success",
-        "items": 0
+        "items": 1
       },
       {
         "source": "federal-register",
         "status": "success",
-        "items": 17
+        "items": 3
       }
     ],
-    "freshArticles": 17
+    "freshArticles": 4
   },
   "articles": [
+    {
+      "id": "6c7b53094dcffe5fee2bcbd9b79213f764c55e80c14c3c031d61868b7f18f7f0",
+      "headline": "Initiation of Five-Year (Sunset) Reviews",
+      "description": "In accordance with the Tariff Act of 1930, as amended (the Act), the U.S. Department of Commerce (Commerce) is automatically initiating the five-year reviews (Sunset Reviews) of the antidumping duty (AD) and countervailing duty (CVD) orders and suspended investigations listed below. The U.S. International Trade Commission (ITC) is publishing concurrently with this notice its notice of Institution of Five-Year Reviews which covers the same orders and suspended investigations.",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2027-01-04T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26689/initiation-of-five-year-sunset-reviews"
+    },
+    {
+      "id": "59b90ebf34779f72439a8d9f7bd16783b7b149d6ada74fe1338c8ba1c74a1dc8",
+      "headline": "Certain Quick Disconnect Devices, Products Containing the Same, and Components Thereof; Notice of Institution of Investigation",
+      "description": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 30, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Colder Products Company of Arden Hills, Minnesota. A supplement was filed on December 17, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after…",
+      "source": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "category": "Global",
+      "region": "Global",
+      "publishedAt": "2027-01-04T00:00:00Z",
+      "datePrecision": "day",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26702/certain-quick-disconnect-devices-products-containing-the-same-and-components-thereof-notice-of"
+    },
+    {
+      "id": "38b519db8282b2012906ad6f5e38f708406667897bff2a25ed317032ab712000",
+      "headline": "EU-Indonesia trade and investment agreements start applying",
+      "description": "European Commission Press release Brussels, 01 Jan 2027 Today, 1 January 2027, the EU-Indonesia Comprehensive Economic Partnership Agreement (CEPA) and Investment Protection Agreement (IPA) will start being provisionally applied.",
+      "source": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/",
+      "category": "Global",
+      "region": "Europe",
+      "publishedAt": "2026-12-31T23:00:00Z",
+      "datePrecision": "timestamp",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912"
+    },
     {
       "id": "9cc787e0d139d11b97d3c1d69c84dcc80c1c9391048007c4d007995676b03c41",
       "headline": "Rio Grande LNG, LLC; Application for Blanket Authorization To Export Previously Imported Liquefied Natural Gas",
