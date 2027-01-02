@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T17:57:51Z",
+  "updatedAt": "2027-01-02T02:28:14Z",
   "featuredIds": [
     "38b519db8282b2012906ad6f5e38f708406667897bff2a25ed317032ab712000"
   ],
   "lastRun": {
-    "startedAt": "2027-01-01T17:57:50Z",
-    "completedAt": "2027-01-01T17:57:51Z",
+    "startedAt": "2027-01-02T02:28:12Z",
+    "completedAt": "2027-01-02T02:28:14Z",
     "successfulSources": 4,
     "sourceResults": [
       {
@@ -21,7 +21,7 @@
       {
         "source": "european-commission",
         "status": "success",
-        "items": 1
+        "items": 0
       },
       {
         "source": "federal-register",
@@ -29,7 +29,7 @@
         "items": 3
       }
     ],
-    "freshArticles": 4
+    "freshArticles": 3
   },
   "articles": [
     {
